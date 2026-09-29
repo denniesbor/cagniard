@@ -11,23 +11,23 @@
     10,
     3
   ],
-  "combined_pdf_sha256": "14b6b6b6d46dfc0c6c12e789cdc4a3d2132884f4b493ad40221d7bd09709cd1f",
+  "combined_pdf_sha256": "f71be337826ead2505157af21aaf984b0a0ec3f2ae60d901adceb1f4af93f3e0",
   "figure_sha256": {
-    "fig_kriging_performance.pdf": "88d9f3f18171c8af1aa6fb9e95dd87057d2a9b28fe4b4ce4ea88102858171a97",
+    "fig_kriging_performance.pdf": "a9db571cb25fd7c874cfb21c355b7ef1289a291b85f9378128839ae41b8df1ed",
     "fig_kriging_performance.png": "1d68fb3c2055952d4a97a7e6bdfce11c52b2ff8af38e4708b743b7f5a80bcb25",
-    "profiles_central_plains.pdf": "fd7337a30a0adf20e5228c4bdd4aaacdf5f38d81466ce65445545edca0420cc8",
+    "profiles_central_plains.pdf": "194a01c0f40a9cbebd2083272d8e839133c80c7bc9206ae1f7d066817ee5712f",
     "profiles_central_plains.png": "fe6d77b352e67c4d7ea40203a291803ae0fd8697a786f750864dd679412ce36b",
-    "profiles_central_texas.pdf": "06164f66185fbd69b1dc109a6d9b513d0e4fa66b49e3d4d25b82f2284ccbce9c",
+    "profiles_central_texas.pdf": "623b02412955be2ac923b4863689cb51f376b61af506e98954c05e55a530fc4c",
     "profiles_central_texas.png": "66fd4c20532deb3127d54e9d91e91244794ee09258f62efa68aae85b1b25f29b",
-    "profiles_mid_atlantic.pdf": "e21af37b50d3df797cdc0bbf8a7084a39f6ca26091687be1912145b908ce780a",
+    "profiles_mid_atlantic.pdf": "7b38ae063e101f9489309dc1109298eb2ab8b43b606a3b62e05ae5a9cf2ebc79",
     "profiles_mid_atlantic.png": "4557d91a0a8f2244d28bce2a905e33d68f3c42320cbde4088ade28a68bb4da8c",
-    "profiles_northern_new_england.pdf": "ed523dc5b35c49d97b568847c15a589f304c261b93007983ac37fd1aa4681761",
+    "profiles_northern_new_england.pdf": "ae09737f40c1506bfd6d7fbde62425c89b6a0d96c284eb599e71456d3286384c",
     "profiles_northern_new_england.png": "c1c9cabfa83deb227ca7dd032ac87ee7e6266fe4ed5c7479b7c8ce1523b39d84",
-    "profiles_pacific_northwest.pdf": "065b9464f3a064e999e3d26b9f6ae796cd60f4d9193882cc4e3ddf60d657869c",
+    "profiles_pacific_northwest.pdf": "c16e6fcc9bda22cb4a536c1937ceeb4bc3a9300f4f4b4a28ab0edeae23a013fc",
     "profiles_pacific_northwest.png": "5e8d04a253a16cf2e1ec3316891dda3f00d53ca8128bfc5dfa6b7349372dda1e",
-    "profiles_southern_rockies.pdf": "efa85fef45042ff7ca327caf6d5874f906c46c976e6a402372d938476c5fd83b",
+    "profiles_southern_rockies.pdf": "797c1c9c42523cc600a2d1837f77ee2a646ad3a0a86f610cba09c50aca50f4a8",
     "profiles_southern_rockies.png": "c9db417cef53df80e3c0da7a4ec96a634c0bb86bdebde2eea7476e35e2f32f87",
-    "withheld_regions.pdf": "356c2b9b8c3f07a02824094c0812b16d7a3c22313153a8ad7ab431bebbf0af4b",
+    "withheld_regions.pdf": "926c2ea8ea874aa40d8550fbdec8dc77d012a81f43d62be8ae21563f2ff25893",
     "withheld_regions.png": "c96c9258c5289043e61392d7470f874ea9050871cc18f5f7beea4657bb446eb0"
   }
 }
