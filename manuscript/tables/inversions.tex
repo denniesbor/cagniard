@@ -1,0 +1,15 @@
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.15\textwidth}*{2}{>{\raggedright\arraybackslash}p{0.39\textwidth}}@{}}
+\toprule
+& Fit to measured tensors & Fit supplied to kriging \\
+\midrule
+Data & $\log_{10}\rho_a$ and phase of $s$ & real and imaginary parts of $s$ \\
+Parameter & $\log_{10}\rho$ of each layer, $\rho$ in \si{\ohm\metre} & $\log_{10}\sigma$ of each layer, $\sigma$ in \si{\siemens\per\metre} \\
+Layers & 16, interfaces log spaced from \SI{300}{\metre} to \SI{247.6}{\kilo\metre} & 10, interfaces at \numlist{0.5;2;5;10;20;40;80;160;320}~\si{\kilo\metre} \\
+Standard error & propagated from $\operatorname{VAR}(s)$, at least \num{0.02} in $\log_{10}\rho_a$ and \SI{0.5}{\degree} in phase & $\sqrt{\operatorname{VAR}(s)/2}$ for each part, at least \SI{5}{\percent} of $|s|$ \\
+Penalty & first differences of $\log_{10}\rho$ & Gaussian prior: adjacent differences with standard deviation \num{0.75}, departures from $-2$ with standard deviation \num{2} \\
+Penalty weight & largest of 13 weights from $10^{1.5}$ to $10^{-1.5}$ that reaches a misfit of 1, otherwise the lowest misfit & fixed, the same at every site \\
+Bounds & $-1\le\log_{10}\rho\le5$ & none \\
+Optimiser & trust region reflective least squares & trust region reflective least squares from two starting profiles \\
+Result & one profile & profile at the posterior mode and the inverse Gauss--Newton covariance \\
+\bottomrule
+\end{tabular}

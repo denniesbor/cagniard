@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or its results, please cite it as below."
+type: software
+title: "Revisiting magnetotelluric theory: layered induction and geoelectric fields"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/denniesbor/cagniard"
+authors:
+  - family-names: Bor
+    given-names: Dennies
+    affiliation: George Mason University
+abstract: >-
+  Code, results, and LaTeX source for a paper that derives the magnetotelluric
+  impedance of a layered Earth from Maxwell's equations, presents the equivalent
+  transmission line, and tests three steps of geoelectric estimation: replacing
+  measured MT tensors at 1616 US sites by fitted layered models, reconstructing
+  the magnetic field at withheld observatories during the storm of 10 and 11 May
+  2024, and interpolating conductivity between MT sites by kriging.
+keywords:
+  - magnetotellurics
+  - geoelectric field
+  - geomagnetically induced currents
+  - transmission line analogy
+  - kriging
+  - space weather

@@ -1,0 +1,165 @@
+{
+  "seed": 29092026,
+  "draws": 1000,
+  "baseline_settings": {
+    "nugget": 0.1,
+    "mix": 0.5,
+    "sd_floor": 0.2,
+    "diag_sd": 0.05,
+    "lengths": [
+      50.0,
+      100.0,
+      200.0,
+      400.0
+    ],
+    "propagate": true,
+    "deconvolve": false
+  },
+  "reproduction": "baseline means equal stored regional predictions within 1e-8",
+  "summary": [
+    {
+      "setting": "baseline",
+      "targets": 149,
+      "median_scalar_error": 0.5727325318173234,
+      "median_tensor_error": 0.7568236006136873,
+      "targets_with_factor_100": 11,
+      "mean_coverage": 0.8251395137301177,
+      "regional_coverage_low": 0.6366758241758241,
+      "regional_coverage_high": 0.9835164835164836
+    },
+    {
+      "setting": "nugget 0.05",
+      "targets": 149,
+      "median_scalar_error": 0.5816429125881167,
+      "median_tensor_error": 0.7315654564050795,
+      "targets_with_factor_100": 8,
+      "mean_coverage": 0.8493823290803157,
+      "regional_coverage_low": 0.7190934065934066,
+      "regional_coverage_high": 0.9698292778649922
+    },
+    {
+      "setting": "nugget 0.2",
+      "targets": 149,
+      "median_scalar_error": 0.553165990368884,
+      "median_tensor_error": 0.741437926744649,
+      "targets_with_factor_100": 9,
+      "mean_coverage": 0.7970032204931534,
+      "regional_coverage_low": 0.6559065934065934,
+      "regional_coverage_high": 0.9814560439560439
+    },
+    {
+      "setting": "sample covariance only",
+      "targets": 149,
+      "median_scalar_error": 0.5656099239215358,
+      "median_tensor_error": 0.7254022126651972,
+      "targets_with_factor_100": 7,
+      "mean_coverage": 0.9112675467709025,
+      "regional_coverage_low": 0.8646449704142012,
+      "regional_coverage_high": 0.9866220735785953
+    },
+    {
+      "setting": "smooth covariance only",
+      "targets": 149,
+      "median_scalar_error": 0.5750682681777726,
+      "median_tensor_error": 0.7399104666106899,
+      "targets_with_factor_100": 11,
+      "mean_coverage": 0.8196534896870469,
+      "regional_coverage_low": 0.6457967032967034,
+      "regional_coverage_high": 0.9877845368916798
+    },
+    {
+      "setting": "standard deviation floor 0.1",
+      "targets": 149,
+      "median_scalar_error": 0.5733310270131071,
+      "median_tensor_error": 0.7568236006136873,
+      "targets_with_factor_100": 11,
+      "mean_coverage": 0.8251395137301177,
+      "regional_coverage_low": 0.6366758241758241,
+      "regional_coverage_high": 0.9835164835164836
+    },
+    {
+      "setting": "standard deviation floor 0.4",
+      "targets": 149,
+      "median_scalar_error": 0.568803404979663,
+      "median_tensor_error": 0.756802924209335,
+      "targets_with_factor_100": 11,
+      "mean_coverage": 0.8219128745974383,
+      "regional_coverage_low": 0.6366758241758241,
+      "regional_coverage_high": 0.9649725274725275
+    },
+    {
+      "setting": "correlation length 100 km only",
+      "targets": 149,
+      "median_scalar_error": 0.5521388672642704,
+      "median_tensor_error": 0.7274045556337262,
+      "targets_with_factor_100": 12,
+      "mean_coverage": 0.8587174570396047,
+      "regional_coverage_low": 0.775,
+      "regional_coverage_high": 0.9848901098901098
+    },
+    {
+      "setting": "correlation length 400 km only",
+      "targets": 149,
+      "median_scalar_error": 0.5776299614476341,
+      "median_tensor_error": 0.7282565975148163,
+      "targets_with_factor_100": 9,
+      "mean_coverage": 0.6518847260122428,
+      "regional_coverage_low": 0.5047252747252747,
+      "regional_coverage_high": 0.8184360282574569
+    },
+    {
+      "setting": "inversion variance removed from sample covariance",
+      "targets": 149,
+      "median_scalar_error": 0.5295765454803654,
+      "median_tensor_error": 0.7291844136763512,
+      "targets_with_factor_100": 9,
+      "mean_coverage": 0.8388245199990165,
+      "regional_coverage_low": 0.6449175824175823,
+      "regional_coverage_high": 0.9835655416012559
+    },
+    {
+      "setting": "inversion covariance not propagated",
+      "targets": 149,
+      "median_scalar_error": 0.5721780725180755,
+      "median_tensor_error": 0.7285441620915108,
+      "targets_with_factor_100": 11,
+      "mean_coverage": 0.8284992747744425,
+      "regional_coverage_low": 0.6263736263736265,
+      "regional_coverage_high": 0.9787578492935636
+    },
+    {
+      "setting": "nearest retained profile",
+      "targets": 149,
+      "median_scalar_error": 0.6354728780192561,
+      "median_tensor_error": 0.7678433296038428,
+      "targets_with_factor_100": 22
+    },
+    {
+      "setting": "mean of retained profiles",
+      "targets": 149,
+      "median_scalar_error": 0.5913394938036654,
+      "median_tensor_error": 0.7266177705608715,
+      "targets_with_factor_100": 7
+    },
+    {
+      "setting": "prior adjacent sd 0.5",
+      "targets": 149,
+      "median_scalar_error": 0.5695468396069634,
+      "median_tensor_error": 0.7323206431590971,
+      "targets_with_factor_100": 11,
+      "mean_coverage": 0.8162339897239226,
+      "regional_coverage_low": 0.6298076923076923,
+      "regional_coverage_high": 0.9821428571428571
+    },
+    {
+      "setting": "prior adjacent sd 1.5",
+      "targets": 149,
+      "median_scalar_error": 0.5382070060264283,
+      "median_tensor_error": 0.7377049074681984,
+      "targets_with_factor_100": 9,
+      "mean_coverage": 0.8423514516803108,
+      "regional_coverage_low": 0.6690384615384615,
+      "regional_coverage_high": 0.9938186813186813
+    }
+  ]
+}

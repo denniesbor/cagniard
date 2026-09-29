@@ -1,0 +1,17 @@
+{
+  "total_local_products": 2470,
+  "network_products": 1616,
+  "source_root": "CONDUCTIVITY_EMTF_ROOT",
+  "station_catalog": "USMTArray_unique_grid_points_1616_sites.txt",
+  "station_catalog_sha256": "d4de0562304833631b0b3794a470eb8a4a82f0d0ceca4f56f81404a7a81737e0",
+  "band_selection": "10 to 10000 s, finite tensor, positive finite variances, scalar relative error <= 0.25",
+  "site_selection": "Full USGS MT station inventory used in this study with at least eight usable native bands",
+  "tensor_order": [
+    "xx",
+    "xy",
+    "yx",
+    "yy"
+  ],
+  "impedance_unit": "ohm",
+  "variance_unit": "ohm squared"
+}

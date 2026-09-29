@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "description": "Original EarthScope metadata for the two displayed MT tensor examples. Coordinates are geographic latitude and longitude in decimal degrees.",
+  "sites": {
+    "WYL18": {
+      "name": "Farson, WY, USA",
+      "latitude": 42.14665,
+      "longitude": -109.6675,
+      "datum": "WGS84",
+      "source_xml": "SPUD_bundle_2025-10-08T14.10.29/MT_TF_USArray.WYL18.2009/USArray.WYL18.2009.xml",
+      "source_sha256": "f9454ba0c3e31acc2f4d874f903a43ee6285b7fcb27272107786d77fe90133d3"
+    },
+    "WYI21": {
+      "name": "Ten Sleep, WY, USA",
+      "latitude": 43.9706,
+      "longitude": -107.251,
+      "datum": "WGS84",
+      "source_xml": "SPUD_bundle_2025-10-08T14.10.29/MT_TF_USArray.WYI21.2009/USArray.WYI21.2009.xml",
+      "source_sha256": "336cc1813bc7f4375d30a07c047b10ef3d0a991733f39919d3ccd923fd5f35ab"
+    }
+  }
+}

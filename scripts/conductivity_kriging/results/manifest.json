@@ -1,0 +1,194 @@
+{
+  "validation.csv": {
+    "bytes": 1203579,
+    "sha256": "cbdc014682d1fbb516c08eaf510f22e1955a0290510c306be377baafa2cd8134"
+  },
+  "synthetic_metrics.csv": {
+    "bytes": 5759,
+    "sha256": "70b872734aff9c03643de64917449490c1bcb1edc903631e4252fd0f9a5380bb"
+  },
+  "summary.csv": {
+    "bytes": 494,
+    "sha256": "05a8e1207ef5fa3e7156b7a666a3c78b8a70fc8b8e36d32c382429130f3fd3f6"
+  },
+  "provenance.json": {
+    "bytes": 2027,
+    "sha256": "841ca7196e798477e1af65ac8088819f853d9d196c1ab060e721b441aaea6708"
+  },
+  "local_fits.csv": {
+    "bytes": 183871,
+    "sha256": "318c7c37c6540b33fd47ac271ac1696d3eaccacea85710403189959fc651134b"
+  },
+  "configuration.json": {
+    "bytes": 920,
+    "sha256": "d3fcfafd93f49ac39467cea5ee0f58ddaa21cd3c27f5169b16214f0b35abb3cd"
+  },
+  "predictions.npz": {
+    "bytes": 29429474,
+    "sha256": "93e64ebb76f6980c433b649b86650c800305137e4f1e2fe48092348c8e4cce24"
+  },
+  "synthetic.npz": {
+    "bytes": 31213,
+    "sha256": "bd41129143b78127e3b20eec28f150257b200bca05312929c5d4b5ef3eafb8c2"
+  },
+  "synthetic_configuration.json": {
+    "bytes": 548,
+    "sha256": "fff74b1dfc4306ca40e678c231c97ae1f5539ed912978e133307134f811cf597"
+  },
+  "local_profiles.npz": {
+    "bytes": 1011150,
+    "sha256": "9e1f699bdf7a3871a033cf0518301904ea60ce20433830a27788314e98ec1783"
+  },
+  "REPORT.md": {
+    "bytes": 15888,
+    "sha256": "c564004d8bc49fe3274bbb27e94071ca701db3c1f28d5af7a8722740107aefe8"
+  },
+  "regional_withholding/validation.csv": {
+    "bytes": 35480,
+    "sha256": "ac4943336a59a66dde51a81488b668c3f5646b1bc10cb5937b1ffbe4579ab8fb"
+  },
+  "regional_withholding/verification.json": {
+    "bytes": 565,
+    "sha256": "e10fd39badb8d68a64860e4c0cd8b19b51f209605da104c698dde442ca4fc7d2"
+  },
+  "regional_withholding/membership.csv": {
+    "bytes": 9438,
+    "sha256": "3a225e7968d1b74ffeb8eea1fc63e0011c89d14a56c0875d25d0894f7e6c29ff"
+  },
+  "regional_withholding/summary.csv": {
+    "bytes": 1712,
+    "sha256": "45a60deee50232084b397f2bca5d777923d2e6552f20b7eb4bf85a690145fe78"
+  },
+  "regional_withholding/configuration.json": {
+    "bytes": 13668,
+    "sha256": "c7105267b2909962270ff8b0686686f0645c574426dc137fc2a1f8e93fdf3a9f"
+  },
+  "regional_withholding/predictions.npz": {
+    "bytes": 745065,
+    "sha256": "498b81a0ab91d718ee9d0ea909f233708b14b5b8da2578238629abac2e181ce8"
+  },
+  "regional_withholding/sensitivity.csv": {
+    "bytes": 247887,
+    "sha256": "094704c3182449ee55c24a0bed701ce01648c0c89a554cfc8649db20fc6c348c"
+  },
+  "regional_withholding/response_discrepancies.csv": {
+    "bytes": 335305,
+    "sha256": "eb3d26578af048460d35b2d8cd196abbec2b0be6a1c0e82d0ebc9a75b7647720"
+  },
+  "regional_withholding/training_sites.csv": {
+    "bytes": 19197,
+    "sha256": "27c8105dcac1e324a76ea95ba46465a1e2f06b5000e3cea95d933f878f158bd8"
+  },
+  "regional_withholding/sensitivity.json": {
+    "bytes": 5457,
+    "sha256": "603019b840b244a0e3b77fa215e036f2c451edea79168686ab4bb60551ee4f2c"
+  },
+  "regional_withholding/computation_provenance.json": {
+    "bytes": 2257,
+    "sha256": "3136d195126cd6cdcd75638e36384a6718875e6409825a3a49ad43d65e1537a9"
+  },
+  "regional_withholding/regional_figures.pdf": {
+    "bytes": 1178756,
+    "sha256": "8fb7e1e330bd7bea682533a52e350c38a2b8d926ffa31283efad3e243bf0538a"
+  },
+  "regional_withholding/extremes.json": {
+    "bytes": 8902,
+    "sha256": "e0c300195607469b85d15628da307c39939bf3600ad18e78814b8caafafde98a"
+  },
+  "regional_withholding/REPORT.md": {
+    "bytes": 21712,
+    "sha256": "11c3a939d366066c2c56416e34696288d7698458f62b066a6468d8a895c61888"
+  },
+  "regional_withholding/figure_provenance.json": {
+    "bytes": 2073,
+    "sha256": "6d57f05d8174fffa427efa24fb43e6517f3231e2c0f56b262656cbde6b5c174c"
+  },
+  "figures/validation_and_uncertainty.pdf": {
+    "bytes": 58718,
+    "sha256": "6716c14c68bc71d623a50b02b24e99ded3d1e0fc56ecd5edc8971c7db1e8947d"
+  },
+  "figures/validation_and_uncertainty.png": {
+    "bytes": 250740,
+    "sha256": "e9e0e0d31a4d53c4d66a973cfe313c9d0e85176df29ede7bc0fd16a08b2f54b3"
+  },
+  "figures/profiles_six_sites.png": {
+    "bytes": 255345,
+    "sha256": "10fd7cb0c7f91b9c7e8cf7f551391cbef351fd15218461e9117b0328e4610cd9"
+  },
+  "figures/known_conductivity_boundary.png": {
+    "bytes": 97314,
+    "sha256": "d3a91dabe102946ac6433bb8d3655cc182341559c065aec3e0f17c5f2f6f19d2"
+  },
+  "figures/known_conductivity_boundary.pdf": {
+    "bytes": 37754,
+    "sha256": "333492332415ec229f754e7668023ad74db82e9131d29c83f905d72cf9a9b665"
+  },
+  "figures/profiles_six_sites.pdf": {
+    "bytes": 80179,
+    "sha256": "1eef7a2200054d82a78d2658447ddb2b2ce489f256d27a58a5a1f85ab96a2ef5"
+  },
+  "regional_withholding/figures/profiles_central_plains.pdf": {
+    "bytes": 95025,
+    "sha256": "3dfe8479da9fe7cb7586529638d1400ebbdb770a058a81a79d7336eb3291e368"
+  },
+  "regional_withholding/figures/profiles_pacific_northwest.pdf": {
+    "bytes": 97904,
+    "sha256": "b53a574c63599dd497e4bd07615c0c2e06e515e3aeac4c41f9c2a187bfcebf74"
+  },
+  "regional_withholding/figures/profiles_mid_atlantic.png": {
+    "bytes": 292860,
+    "sha256": "4557d91a0a8f2244d28bce2a905e33d68f3c42320cbde4088ade28a68bb4da8c"
+  },
+  "regional_withholding/figures/withheld_regions.pdf": {
+    "bytes": 572723,
+    "sha256": "d7c29b4595eb239ac457d12fafee38fe039a2fd1b25a5b024d88c229f47b8d2e"
+  },
+  "regional_withholding/figures/profiles_mid_atlantic.pdf": {
+    "bytes": 95294,
+    "sha256": "24e17b5d581c4a14b8a14a566995e05ce30d11125a6ea631080a16e76bd3fdc2"
+  },
+  "regional_withholding/figures/profiles_central_plains.png": {
+    "bytes": 339128,
+    "sha256": "fe6d77b352e67c4d7ea40203a291803ae0fd8697a786f750864dd679412ce36b"
+  },
+  "regional_withholding/figures/profiles_northern_new_england.pdf": {
+    "bytes": 95118,
+    "sha256": "9c8ebc0f14e0ee1199facb99f27f7007080fcba24b98c526f0766a5e3d530d42"
+  },
+  "regional_withholding/figures/profiles_southern_rockies.pdf": {
+    "bytes": 95279,
+    "sha256": "80ddb6df606c01ceffdfc00690b7ab5cb4ad4f020e20acad4965d0a6e64e510e"
+  },
+  "regional_withholding/figures/profiles_pacific_northwest.png": {
+    "bytes": 328010,
+    "sha256": "5e8d04a253a16cf2e1ec3316891dda3f00d53ca8128bfc5dfa6b7349372dda1e"
+  },
+  "regional_withholding/figures/profiles_central_texas.pdf": {
+    "bytes": 94392,
+    "sha256": "7c3640e5c70a7ed8f16c6accedda4214f41a989ce6a0bb04d612d481c9c1b879"
+  },
+  "regional_withholding/figures/profiles_southern_rockies.png": {
+    "bytes": 312905,
+    "sha256": "c9db417cef53df80e3c0da7a4ec96a634c0bb86bdebde2eea7476e35e2f32f87"
+  },
+  "regional_withholding/figures/profiles_northern_new_england.png": {
+    "bytes": 327548,
+    "sha256": "c1c9cabfa83deb227ca7dd032ac87ee7e6266fe4ed5c7479b7c8ce1523b39d84"
+  },
+  "regional_withholding/figures/fig_kriging_performance.pdf": {
+    "bytes": 33323,
+    "sha256": "9ed07d81eab8ac05d013c5c27041c035e63c070bc2312f27a808ef28d6373c8c"
+  },
+  "regional_withholding/figures/profiles_central_texas.png": {
+    "bytes": 319741,
+    "sha256": "66fd4c20532deb3127d54e9d91e91244794ee09258f62efa68aae85b1b25f29b"
+  },
+  "regional_withholding/figures/fig_kriging_performance.png": {
+    "bytes": 369093,
+    "sha256": "1d68fb3c2055952d4a97a7e6bdfce11c52b2ff8af38e4708b743b7f5a80bcb25"
+  },
+  "regional_withholding/figures/withheld_regions.png": {
+    "bytes": 359918,
+    "sha256": "c96c9258c5289043e61392d7470f874ea9050871cc18f5f7beea4657bb446eb0"
+  }
+}

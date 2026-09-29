@@ -1,0 +1,81 @@
+{
+  "storm_outside_band_energy": {
+    "sites": 1614,
+    "median": 0.0009006887595639874,
+    "p90": 0.0037719999324624075,
+    "max": 0.009419643575777533
+  },
+  "storm_outside_band_field": {
+    "sites": 1614,
+    "median": 0.006076303059438209,
+    "p90": 0.01912108189166581,
+    "max": 0.07146725102910591
+  },
+  "storm_projected_antisymmetry": {
+    "sites": 1614,
+    "median": 0.004172745671582767,
+    "p90": 0.011023252835206401,
+    "max": 0.15241583736307818
+  },
+  "storm_projected_antisymmetry_field": {
+    "sites": 1614,
+    "median": 0.004056622744402426,
+    "p90": 0.011377022091564612,
+    "max": 0.09800907912228614
+  },
+  "storm_sampled_antisymmetry": {
+    "sites": 1614,
+    "median": 0.003986312430554027,
+    "p90": 0.010241809892577272,
+    "max": 0.054524355472312463
+  },
+  "storm_sampled_antisymmetry_field": {
+    "sites": 1614,
+    "median": 0.004132160670231862,
+    "p90": 0.012121865717105383,
+    "max": 0.06283377940359229
+  },
+  "synthetic_outside_band_energy": {
+    "sites": 1616,
+    "median": 0.024062391674690462,
+    "p90": 0.024062391674690462,
+    "max": 0.2226503468099313
+  },
+  "synthetic_outside_band_field": {
+    "sites": 1616,
+    "median": 0.03835549641342229,
+    "p90": 0.053895047961874824,
+    "max": 0.17939525183718733
+  },
+  "synthetic_projected_antisymmetry": {
+    "sites": 1616,
+    "median": 0.004535895344437756,
+    "p90": 0.012718545847579765,
+    "max": 0.10436517293896988
+  },
+  "synthetic_projected_antisymmetry_field": {
+    "sites": 1616,
+    "median": 0.0045606582883055795,
+    "p90": 0.014072735053059327,
+    "max": 0.09886083346515728
+  },
+  "synthetic_sampled_antisymmetry": {
+    "sites": 1616,
+    "median": 0.003250879412036914,
+    "p90": 0.009709712462362638,
+    "max": 0.08062490805237398
+  },
+  "synthetic_sampled_antisymmetry_field": {
+    "sites": 1616,
+    "median": 0.004811953430283613,
+    "p90": 0.01569665312175457,
+    "max": 0.08868217313648959
+  },
+  "definitions": {
+    "antisymmetry": "norm of (Zxy + Zyx) over norm of Zxy after smoothing, on the padded transform grid inside the band",
+    "antisymmetry_field": "vector difference between the field from the smoothed tensor and from its antisymmetric part, over the RMS field from the measured tensor",
+    "outside_band_energy": "share of the energy of the padded magnetic spectrum outside the retained band",
+    "outside_band_field": "vector difference between the reference field and the field with the tensor set to zero outside the band, over the RMS reference field",
+    "smoothing": "scipy UnivariateSpline with s equal to the number of retained periods and weights 1/sqrt(reported variance), per entry and part"
+  }
+}

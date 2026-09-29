@@ -1,0 +1,106 @@
+{
+  "dataset": "Natural Earth 1:110m, copied from the Cartopy data directory",
+  "files": {
+    "ne_110m_land.shp": {
+      "source": "shapefiles/natural_earth/physical/ne_110m_land.shp",
+      "sha256": "8689e6932b8e370e2ca4587cf3ba21e460b1235db37b6ed3c172c35b4a6088de"
+    },
+    "ne_110m_land.shx": {
+      "source": "shapefiles/natural_earth/physical/ne_110m_land.shx",
+      "sha256": "2719254764a70262a34333581d582d503b8af5d6626e6da4eb2b5f86e7316faa"
+    },
+    "ne_110m_land.dbf": {
+      "source": "shapefiles/natural_earth/physical/ne_110m_land.dbf",
+      "sha256": "db7cf6d2de2811df09bd7fcc6f243ab78a715b83571a0cb7b36b4e2af3297caa"
+    },
+    "ne_110m_land.prj": {
+      "source": "shapefiles/natural_earth/physical/ne_110m_land.prj",
+      "sha256": "3259f0e55290a82b1350646f604e8a7ee1e2136c0320a40fad838ab40819fff8"
+    },
+    "ne_110m_land.cpg": {
+      "source": "shapefiles/natural_earth/physical/ne_110m_land.cpg",
+      "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+    },
+    "ne_110m_coastline.shp": {
+      "source": "shapefiles/natural_earth/physical/ne_110m_coastline.shp",
+      "sha256": "a1f8285d0e0a4858392cd78fc74fa3ee4cd9088947cf6e3693729dc852d70b60"
+    },
+    "ne_110m_coastline.shx": {
+      "source": "shapefiles/natural_earth/physical/ne_110m_coastline.shx",
+      "sha256": "53d8c141edfb7e05c59feecc7bb64b0e22bc2e282dfa1024d20ae54c3ef7b01e"
+    },
+    "ne_110m_coastline.dbf": {
+      "source": "shapefiles/natural_earth/physical/ne_110m_coastline.dbf",
+      "sha256": "ac7e59083a862bafc20b86d73595fdf2a7c0693a411cf3ba91910a5de9df9bc3"
+    },
+    "ne_110m_coastline.prj": {
+      "source": "shapefiles/natural_earth/physical/ne_110m_coastline.prj",
+      "sha256": "3259f0e55290a82b1350646f604e8a7ee1e2136c0320a40fad838ab40819fff8"
+    },
+    "ne_110m_coastline.cpg": {
+      "source": "shapefiles/natural_earth/physical/ne_110m_coastline.cpg",
+      "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+    },
+    "ne_110m_lakes.shp": {
+      "source": "shapefiles/natural_earth/physical/ne_110m_lakes.shp",
+      "sha256": "e65b633578c284776b452bcea07126747d3d6484a507ca43866097059a389dfd"
+    },
+    "ne_110m_lakes.shx": {
+      "source": "shapefiles/natural_earth/physical/ne_110m_lakes.shx",
+      "sha256": "954c018f338248ba6ec6fde3cfe0f8742a4bdb2f886fe888baf6d7b5433c39ab"
+    },
+    "ne_110m_lakes.dbf": {
+      "source": "shapefiles/natural_earth/physical/ne_110m_lakes.dbf",
+      "sha256": "ee65c43bdb14463f9a31eda58f7245e3ae0796ac606a67bea0e8386080878cbf"
+    },
+    "ne_110m_lakes.prj": {
+      "source": "shapefiles/natural_earth/physical/ne_110m_lakes.prj",
+      "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4"
+    },
+    "ne_110m_lakes.cpg": {
+      "source": "shapefiles/natural_earth/physical/ne_110m_lakes.cpg",
+      "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+    },
+    "ne_110m_admin_0_boundary_lines_land.shp": {
+      "source": "shapefiles/natural_earth/cultural/ne_110m_admin_0_boundary_lines_land.shp",
+      "sha256": "d19f784f92626816c064f878571f61bc43ec7bfc407666ce6a450d6e757afff0"
+    },
+    "ne_110m_admin_0_boundary_lines_land.shx": {
+      "source": "shapefiles/natural_earth/cultural/ne_110m_admin_0_boundary_lines_land.shx",
+      "sha256": "849899c47c51c6edd04750307b21cb109ae4c7e8ca3c5fee8606f8646dbe2787"
+    },
+    "ne_110m_admin_0_boundary_lines_land.dbf": {
+      "source": "shapefiles/natural_earth/cultural/ne_110m_admin_0_boundary_lines_land.dbf",
+      "sha256": "373d7a150b9f8dcb6ec918b52eea0f0361ad40ef433602a1b9f59b4de668daec"
+    },
+    "ne_110m_admin_0_boundary_lines_land.prj": {
+      "source": "shapefiles/natural_earth/cultural/ne_110m_admin_0_boundary_lines_land.prj",
+      "sha256": "3259f0e55290a82b1350646f604e8a7ee1e2136c0320a40fad838ab40819fff8"
+    },
+    "ne_110m_admin_0_boundary_lines_land.cpg": {
+      "source": "shapefiles/natural_earth/cultural/ne_110m_admin_0_boundary_lines_land.cpg",
+      "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+    },
+    "ne_110m_admin_1_states_provinces_lakes.shp": {
+      "source": "shapefiles/natural_earth/cultural/ne_110m_admin_1_states_provinces_lakes.shp",
+      "sha256": "579c0c4fff01b417e4b3923259bf6de6ff165e1c87f309db9b45c78d2704022a"
+    },
+    "ne_110m_admin_1_states_provinces_lakes.shx": {
+      "source": "shapefiles/natural_earth/cultural/ne_110m_admin_1_states_provinces_lakes.shx",
+      "sha256": "1480b41b542b9cf8ce126a32d962e43973100394352958e5afcff0099901bdd5"
+    },
+    "ne_110m_admin_1_states_provinces_lakes.dbf": {
+      "source": "shapefiles/natural_earth/cultural/ne_110m_admin_1_states_provinces_lakes.dbf",
+      "sha256": "70268ef39c77531822311ec9779010531f22b6d8270976add033253bd262c3c9"
+    },
+    "ne_110m_admin_1_states_provinces_lakes.prj": {
+      "source": "shapefiles/natural_earth/cultural/ne_110m_admin_1_states_provinces_lakes.prj",
+      "sha256": "3259f0e55290a82b1350646f604e8a7ee1e2136c0320a40fad838ab40819fff8"
+    },
+    "ne_110m_admin_1_states_provinces_lakes.cpg": {
+      "source": "shapefiles/natural_earth/cultural/ne_110m_admin_1_states_provinces_lakes.cpg",
+      "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+    }
+  },
+  "source_root": "cartopy.config['data_dir']"
+}

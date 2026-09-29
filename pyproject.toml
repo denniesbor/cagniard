@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mt-tl"
+version = "1.0.0"
+description = "Layered magnetotelluric induction, the transmission line analogy, and geoelectric fields"
+authors = [{ name = "Dennies Bor" }]
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+# Pinned to the versions that produced the committed results. bezpy is taken
+# from its repository at the commit used for every study, because the package
+# index release lags the fixes that change how archived EMTF files are read.
+dependencies = [
+  "bezpy @ git+https://github.com/greglucas/bezpy@39ed8ee6e8deacf3c8c98e4d73c2df58d23a0cc5",
+  "cartopy==0.25.0",
+  "matplotlib==3.10.8",
+  "numpy==2.4.3",
+  "pandas==3.0.1",
+  "pysecs==0.4.0",
+  "scipy==1.17.1",
+  "shapely==2.0.7",
+]
+
+[project.optional-dependencies]
+test = ["pytest==9.1.1"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests", "scripts/conductivity_kriging"]
+python_files = ["test_*.py", "tests.py"]

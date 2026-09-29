@@ -1,0 +1,67 @@
+{
+  "sites": 1616,
+  "band_s": [
+    10.0,
+    10000.0
+  ],
+  "periods": {
+    "archived": 50266,
+    "in_band": 42016,
+    "not_finite": 4,
+    "imprecise": 111,
+    "retained": 41901
+  },
+  "bundles": {
+    "SPUD_bundle_2025-10-08T13.56.16": 557,
+    "SPUD_bundle_2025-10-08T14.10.29": 1032,
+    "SPUD_bundle_2025-10-08T14.11.02": 22,
+    "SPUD_bundle_2025-10-08T14.48.06": 5
+  },
+  "sign_conventions": {
+    "exp(+ i\\omega t)": 1616
+  },
+  "impedance_units": {
+    "[mV/km]/[nT]": 1616
+  },
+  "storm_excluded": {
+    "storm": [
+      {
+        "site": "CAY08",
+        "shortest_retained_s": 19.69231,
+        "longest_retained_s": 273.0667
+      },
+      {
+        "site": "REK58",
+        "shortest_retained_s": 11.63636,
+        "longest_retained_s": 528.5161
+      }
+    ],
+    "storm300": [
+      {
+        "site": "CAY08",
+        "shortest_retained_s": 19.69231,
+        "longest_retained_s": 273.0667
+      },
+      {
+        "site": "M2E13",
+        "shortest_retained_s": 11.63636,
+        "longest_retained_s": 1092.267
+      },
+      {
+        "site": "REK58",
+        "shortest_retained_s": 11.63636,
+        "longest_retained_s": 528.5161
+      },
+      {
+        "site": "FL005",
+        "shortest_retained_s": 15.05882,
+        "longest_retained_s": 862.3158
+      },
+      {
+        "site": "FL019",
+        "shortest_retained_s": 10.92267,
+        "longest_retained_s": 1048.576
+      }
+    ]
+  }
+}

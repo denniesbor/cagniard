@@ -1,0 +1,302 @@
+{
+  "extremes": {
+    "factor": 100.0,
+    "targets": 149,
+    "site_periods": 3869,
+    "failing_site_periods": 185,
+    "failing_where_local_fit_also_fails": 18,
+    "local_fit_failing_site_periods": 55,
+    "failing_overpredicted": 84,
+    "failing_underpredicted": 101,
+    "sites": 11,
+    "sites_isolated_single_period": 1,
+    "sites_with_band_of_three_or_more": 10,
+    "cases": [
+      {
+        "region": "Mid-Atlantic",
+        "site": "MBB05",
+        "periods": 25,
+        "failing_periods": 3,
+        "longest_failing_run": 3,
+        "failing_period_range_s": [
+          3120.762,
+          7281.778
+        ],
+        "overpredicted": 3,
+        "underpredicted": 0,
+        "max_factor": 111.74508590165868,
+        "local_fit_factor_at_failing_median": 1.0906394919202438,
+        "local_fit_factor_at_failing_max": 1.136746340026685,
+        "local_fit_also_100_at_failing": 0,
+        "measurement_relative_error_at_failing_median": 0.01645858627023711
+      },
+      {
+        "region": "Mid-Atlantic",
+        "site": "VAQ55",
+        "periods": 25,
+        "failing_periods": 25,
+        "longest_failing_run": 25,
+        "failing_period_range_s": [
+          11.63636,
+          4681.143
+        ],
+        "overpredicted": 25,
+        "underpredicted": 0,
+        "max_factor": 807.3024607616663,
+        "local_fit_factor_at_failing_median": 1.0206743007588504,
+        "local_fit_factor_at_failing_max": 3.2334450828081267,
+        "local_fit_also_100_at_failing": 0,
+        "measurement_relative_error_at_failing_median": 0.006808418882478525
+      },
+      {
+        "region": "Mid-Atlantic",
+        "site": "VAS55",
+        "periods": 21,
+        "failing_periods": 21,
+        "longest_failing_run": 21,
+        "failing_period_range_s": [
+          15.05882,
+          4681.143
+        ],
+        "overpredicted": 21,
+        "underpredicted": 0,
+        "max_factor": 6777.60585032064,
+        "local_fit_factor_at_failing_median": 131.5751951363352,
+        "local_fit_factor_at_failing_max": 2994.470879884058,
+        "local_fit_also_100_at_failing": 14,
+        "measurement_relative_error_at_failing_median": 0.04006008917533712
+      },
+      {
+        "region": "Northern New England",
+        "site": "MEB61",
+        "periods": 21,
+        "failing_periods": 10,
+        "longest_failing_run": 10,
+        "failing_period_range_s": [
+          19.69231,
+          170.6667
+        ],
+        "overpredicted": 10,
+        "underpredicted": 0,
+        "max_factor": 791.5935785911589,
+        "local_fit_factor_at_failing_median": 72.19101125800915,
+        "local_fit_factor_at_failing_max": 354.84779092134124,
+        "local_fit_also_100_at_failing": 4,
+        "measurement_relative_error_at_failing_median": 0.014434217666858729
+      },
+      {
+        "region": "Northern New England",
+        "site": "MEB63",
+        "periods": 26,
+        "failing_periods": 24,
+        "longest_failing_run": 23,
+        "failing_period_range_s": [
+          11.63636,
+          7281.778
+        ],
+        "overpredicted": 24,
+        "underpredicted": 0,
+        "max_factor": 419.5936811496131,
+        "local_fit_factor_at_failing_median": 1.0413171748964039,
+        "local_fit_factor_at_failing_max": 1.2570027158695507,
+        "local_fit_also_100_at_failing": 0,
+        "measurement_relative_error_at_failing_median": 0.005668926639281369
+      },
+      {
+        "region": "Pacific Northwest",
+        "site": "WAB08",
+        "periods": 26,
+        "failing_periods": 25,
+        "longest_failing_run": 25,
+        "failing_period_range_s": [
+          11.63636,
+          4681.143
+        ],
+        "overpredicted": 0,
+        "underpredicted": 25,
+        "max_factor": 1714.236436327986,
+        "local_fit_factor_at_failing_median": 1.019891420297448,
+        "local_fit_factor_at_failing_max": 1.1292573656736664,
+        "local_fit_also_100_at_failing": 0,
+        "measurement_relative_error_at_failing_median": 0.0015383376535640413
+      },
+      {
+        "region": "Pacific Northwest",
+        "site": "WAC07",
+        "periods": 26,
+        "failing_periods": 5,
+        "longest_failing_run": 5,
+        "failing_period_range_s": [
+          11.63636,
+          33.03226
+        ],
+        "overpredicted": 0,
+        "underpredicted": 5,
+        "max_factor": 226.78176143668583,
+        "local_fit_factor_at_failing_median": 1.0144934715973808,
+        "local_fit_factor_at_failing_max": 1.0390724170076635,
+        "local_fit_also_100_at_failing": 0,
+        "measurement_relative_error_at_failing_median": 0.0021304539422716093
+      },
+      {
+        "region": "Pacific Northwest",
+        "site": "WAC08",
+        "periods": 26,
+        "failing_periods": 25,
+        "longest_failing_run": 25,
+        "failing_period_range_s": [
+          11.63636,
+          4681.143
+        ],
+        "overpredicted": 0,
+        "underpredicted": 25,
+        "max_factor": 2589.3559950463423,
+        "local_fit_factor_at_failing_median": 1.0124429275948428,
+        "local_fit_factor_at_failing_max": 1.0791519228776263,
+        "local_fit_also_100_at_failing": 0,
+        "measurement_relative_error_at_failing_median": 0.002079695220760603
+      },
+      {
+        "region": "Pacific Northwest",
+        "site": "WAC09",
+        "periods": 26,
+        "failing_periods": 26,
+        "longest_failing_run": 26,
+        "failing_period_range_s": [
+          11.63636,
+          7281.778
+        ],
+        "overpredicted": 0,
+        "underpredicted": 26,
+        "max_factor": 5954.911210211112,
+        "local_fit_factor_at_failing_median": 1.0146227086794695,
+        "local_fit_factor_at_failing_max": 1.0816347519345753,
+        "local_fit_also_100_at_failing": 0,
+        "measurement_relative_error_at_failing_median": 0.00271129369661506
+      },
+      {
+        "region": "Southern Rockies",
+        "site": "COP24",
+        "periods": 26,
+        "failing_periods": 20,
+        "longest_failing_run": 20,
+        "failing_period_range_s": [
+          53.89474,
+          7281.778
+        ],
+        "overpredicted": 0,
+        "underpredicted": 20,
+        "max_factor": 232.67662999465003,
+        "local_fit_factor_at_failing_median": 1.0850331159576772,
+        "local_fit_factor_at_failing_max": 1.2023978285232155,
+        "local_fit_also_100_at_failing": 0,
+        "measurement_relative_error_at_failing_median": 0.0025186678871022424
+      },
+      {
+        "region": "Southern Rockies",
+        "site": "COT23",
+        "periods": 26,
+        "failing_periods": 1,
+        "longest_failing_run": 1,
+        "failing_period_range_s": [
+          11.63636,
+          11.63636
+        ],
+        "overpredicted": 1,
+        "underpredicted": 0,
+        "max_factor": 114.08527813348572,
+        "local_fit_factor_at_failing_median": 1.0567727230738062,
+        "local_fit_factor_at_failing_max": 1.0567727230738062,
+        "local_fit_also_100_at_failing": 0,
+        "measurement_relative_error_at_failing_median": 0.004757034449190865
+      }
+    ]
+  },
+  "prior_influence": {
+    "layer_top_km": [
+      0.0,
+      0.5,
+      2.0,
+      5.0,
+      10.0,
+      20.0,
+      40.0,
+      80.0,
+      160.0,
+      320.0
+    ],
+    "prior_sd": [
+      1.1165362769147529,
+      0.9901141242451256,
+      0.9247137943998285,
+      0.8933328373424996,
+      0.880880155530091,
+      0.880880155530091,
+      0.8933328373424996,
+      0.9247137943998284,
+      0.9901141242451256,
+      1.1165362769147529
+    ],
+    "median_posterior_to_prior_variance": [
+      0.17708185892474915,
+      0.11157433897015004,
+      0.17443052598172748,
+      0.21068894627756396,
+      0.16555647630108514,
+      0.05218611715050166,
+      0.028922107705552848,
+      0.014721917126370321,
+      0.01840492747156248,
+      0.12582828562273174
+    ],
+    "sites_with_ratio_above_half": [
+      284,
+      112,
+      43,
+      17,
+      24,
+      26,
+      26,
+      49,
+      109,
+      301
+    ],
+    "spread_of_fitted_profiles_variance": [
+      1.0244875848624229,
+      1.095665932855975,
+      0.8843765867960155,
+      0.7841713714753957,
+      0.8258504187178546,
+      0.8007647571796404,
+      0.7596425721993739,
+      0.9699940870125134,
+      1.1005731870448958,
+      0.6218768394736365
+    ],
+    "mean_inversion_variance": [
+      0.3049514049590898,
+      0.16551891118608225,
+      0.15857091705796358,
+      0.16576187368171175,
+      0.1267966201199177,
+      0.07576967044583881,
+      0.05633137249614999,
+      0.05046331862602924,
+      0.1109318572236572,
+      0.31415812323070513
+    ],
+    "inversion_share_of_spread": [
+      0.29766237235567994,
+      0.1510669504477873,
+      0.17930248202572385,
+      0.21138475556667619,
+      0.15353460777651648,
+      0.09462163483905792,
+      0.07415510209367965,
+      0.05202435695402156,
+      0.10079462095702676,
+      0.5051773973390167
+    ],
+    "sites": 1616
+  }
+}

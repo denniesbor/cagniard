@@ -1,0 +1,173 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{gmu_project}[2026/08/31 GMU academic paper and proposal style]
+
+\newif\ifgmuproposal
+\gmuproposalfalse
+\DeclareOption{proposal}{\gmuproposaltrue}
+\DeclareOption*{\PackageWarning{gmu_project}{Unknown option `\CurrentOption'}}
+\ProcessOptions\relax
+
+\RequirePackage[margin=1in]{geometry}
+\RequirePackage{newtxtext}
+\RequirePackage{newtxmath}
+\RequirePackage{setspace}
+\RequirePackage{fancyhdr}
+\RequirePackage{enumitem}
+\RequirePackage{graphicx}
+\RequirePackage{xcolor}
+\RequirePackage{etoolbox}
+\ifgmuproposal
+    \RequirePackage{multicol}
+    \RequirePackage{microtype}
+    \RequirePackage{titlesec}
+    \RequirePackage{caption}
+    \RequirePackage{needspace}
+\fi
+
+\RequirePackage[authoryear,round]{natbib}
+\RequirePackage{url}
+\RequirePackage[hidelinks]{hyperref}
+
+\definecolor{GMUGreen}{HTML}{005239}
+\definecolor{GMUGold}{HTML}{FFC733}
+\definecolor{GMUBlack}{HTML}{333333}
+\definecolor{GMULightGray}{HTML}{F0F2F1}
+
+\ifgmuproposal
+    \geometry{top=0.24in,bottom=0.62in,left=0.70in,right=0.70in}
+    \setstretch{1.04}
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{3pt}
+    \setlength{\columnsep}{0.28in}
+    \setlength{\columnseprule}{0.2pt}
+    \setlist{nosep,leftmargin=1.2em,labelsep=0.35em}
+\else
+    \doublespacing
+    \setlength{\parindent}{0.5in}
+    \setlength{\parskip}{0pt}
+    \setlist{nosep}
+    \setlist[itemize]{leftmargin=1.2in,labelsep=0.3em}
+    \setlist[enumerate]{leftmargin=1.2in,labelsep=0.3em}
+    \setlist[description]{leftmargin=1in,labelwidth=0.8in}
+\fi
+
+\newcommand{\studentname}{}
+\newcommand{\papertitle}{}
+\newcommand{\proposalsubtitle}{}
+\newcommand{\proposalunit}{George Mason University}
+\newcommand{\proposaldate}{\today}
+\newcommand{\gmulogopath}{george-mason-logo-cropped.png}
+
+\newcommand{\setstudent}[1]{\renewcommand{\studentname}{#1}}
+\newcommand{\settitle}[1]{\renewcommand{\papertitle}{#1}}
+\newcommand{\setsubtitle}[1]{\renewcommand{\proposalsubtitle}{#1}}
+\newcommand{\setproposalunit}[1]{\renewcommand{\proposalunit}{#1}}
+\newcommand{\setproposaldate}[1]{\renewcommand{\proposaldate}{#1}}
+\newcommand{\setgmulogo}[1]{\renewcommand{\gmulogopath}{#1}}
+
+\newcommand{\maketitlepage}{%
+    \begin{titlepage}
+        \centering
+        \vspace*{1.5in}
+        {\Large\bfseries \papertitle \par}
+        \vspace{1in}
+        {\large \studentname \par}
+        \vspace{2em}
+        {\large PHYS 665: Planetary Atmospheres and Ionospheres \par}
+        \vspace{1em}
+        {\large Department of Physics \par}
+        {\large Department of Geography and Geoinformation Science \par}
+        \vspace{1em}
+        {\large College of Science \par}
+        {\large George Mason University \par}
+        \vspace{2em}
+        {\large \today \par}
+        \vfill
+    \end{titlepage}
+}
+
+\newcommand{\makeproposalheader}{%
+    \noindent
+    \begin{minipage}[c]{0.16\textwidth}
+        {\small\bfseries\color{GMUBlack}\studentname\par}
+        {\footnotesize\color{GMUBlack}\proposaldate\par}
+    \end{minipage}%
+    \hfill
+    \begin{minipage}[c]{0.50\textwidth}
+        \centering
+        {\fontsize{13.5}{15.5}\selectfont\bfseries\color{GMUGreen}\papertitle\par}
+    \end{minipage}%
+    \hfill
+    \begin{minipage}[c]{0.25\textwidth}
+        \raggedleft
+        \IfFileExists{\gmulogopath}{%
+            \includegraphics[width=\linewidth,height=0.54in,keepaspectratio]{\gmulogopath}%
+        }{%
+            \fbox{\footnotesize Set logo with \texttt{\string\setgmulogo}}%
+        }
+    \end{minipage}
+    \par\vspace{4pt}
+    {\color{GMUGold}\rule{\textwidth}{1.6pt}}\par
+    \vspace{4pt}
+}
+
+\newsavebox{\gmuabstractbox}
+\newenvironment{proposalabstract}{%
+    \par\smallskip\noindent
+    \begin{lrbox}{\gmuabstractbox}%
+    \begin{minipage}{\dimexpr\textwidth-2\fboxsep\relax}%
+    \small\textbf{Abstract.}\enspace
+}{%
+    \end{minipage}%
+    \end{lrbox}%
+    \colorbox{GMULightGray}{\usebox{\gmuabstractbox}}%
+    \par\medskip
+}
+
+\newenvironment{proposalcolumns}[1][2]{%
+    \begin{multicols}{#1}\raggedcolumns
+}{%
+    \end{multicols}
+}
+\newcommand{\proposalcolumnbreak}{\columnbreak}
+
+\newenvironment{proposalfigure}[1][8\baselineskip]{%
+    \par\medskip
+    \Needspace{#1}%
+    \noindent\begin{minipage}{\linewidth}\centering
+    \captionsetup{hypcap=false}%
+}{%
+    \end{minipage}%
+    \par\medskip
+}
+
+\newcommand{\proposalbibliography}[2][plainnat]{%
+    \clearpage
+    \bibliographystyle{#1}
+    \bibliography{#2}
+}
+
+\ifgmuproposal
+    \titleformat{\section}
+        {\large\bfseries\color{GMUGreen}}
+        {}{0pt}{}
+        [\vspace{1.5pt}{\color{GMUGold}\titlerule[1.1pt]}]
+    \titlespacing*{\section}{0pt}{6pt}{3pt}
+
+    \titleformat{\subsection}
+        {\normalsize\bfseries\color{GMUGreen}}
+        {}{0pt}{}
+    \titlespacing*{\subsection}{0pt}{5pt}{2pt}
+\fi
+
+\pagestyle{fancy}
+\fancyhf{}
+\setlength{\headheight}{14pt}
+\renewcommand{\headrulewidth}{0pt}
+\ifgmuproposal
+    \fancyfoot[R]{\footnotesize\thepage}
+\else
+    \rhead{\thepage}
+\fi
+
+\AtBeginDocument{\pagenumbering{arabic}}

@@ -1,0 +1,51 @@
+{
+  "sites": 1616,
+  "retained_periods": 41901,
+  "variance_equals_residual_times_inverse_signal_max_relative_difference": 1.2553796159552036e-06,
+  "cross_covariance_bound_fraction_of_projection_variance": {
+    "median": 0.04701843735058719,
+    "p90": 0.16536240062999683,
+    "p99": 0.34718272325603666,
+    "max": 0.9984693285290334,
+    "periods_above_0p1": 9952,
+    "sites_with_any_period_above_0p1": 1196
+  },
+  "invalid_covariance_periods": 20,
+  "invalid_covariance_sites": [
+    "ARU42",
+    "AZW15",
+    "FL007"
+  ],
+  "invalid_covariance_records": {
+    "ARU42": [
+      862.3158,
+      1092.267,
+      2259.862,
+      4681.143
+    ],
+    "AZW15": [
+      15.05882,
+      19.69231,
+      25.6,
+      215.579,
+      3120.762
+    ],
+    "FL007": [
+      132.129,
+      170.6667,
+      273.0667,
+      341.3333,
+      528.5161,
+      682.6667,
+      1365.333,
+      1638.4,
+      2259.862,
+      3120.762,
+      7281.778
+    ]
+  },
+  "kriging_inversion_periods_where_5_percent_floor_sets_error": 0.9873750029832223,
+  "ground_inversion_periods_where_rho_floor_sets_error": 0.9452280375170043,
+  "ground_inversion_periods_where_phase_floor_sets_error": 0.7932268919596192,
+  "definition": "cross bound = min(2|RESIDCOV[Ex,Ey]||INVSIGCOV[Hy,Hx]|, 2 sqrt(VAR[xy] VAR[yx])) / (VAR[xy] + VAR[yx]) where both stored matrices are valid covariances, and 2 sqrt(VAR[xy] VAR[yx]) / (VAR[xy] + VAR[yx]) where either violates Cauchy-Schwarz, an upper bound on |2 Re Cov(Zxy, Zyx)| relative to the variance sum"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "artifact_sha256": "69dfa2826a7061a9bb87db7ba2ee6f7ff5e3fbe4c282ba65363ae773d2e3f6f2",
+  "sources": {
+    "WYL18": {
+      "name": "Farson, WY, USA",
+      "latitude": 42.14665,
+      "longitude": -109.6675,
+      "datum": "WGS84",
+      "source_xml": "SPUD_bundle_2025-10-08T14.10.29/MT_TF_USArray.WYL18.2009/USArray.WYL18.2009.xml",
+      "source_sha256": "f9454ba0c3e31acc2f4d874f903a43ee6285b7fcb27272107786d77fe90133d3"
+    },
+    "WYI21": {
+      "name": "Ten Sleep, WY, USA",
+      "latitude": 43.9706,
+      "longitude": -107.251,
+      "datum": "WGS84",
+      "source_xml": "SPUD_bundle_2025-10-08T14.10.29/MT_TF_USArray.WYI21.2009/USArray.WYI21.2009.xml",
+      "source_sha256": "336cc1813bc7f4375d30a07c047b10ef3d0a991733f39919d3ccd923fd5f35ab"
+    }
+  },
+  "existing_figure_inputs_sha256": "68e824e00dc1a892006ef50882945d538421a12f1da723d5b8606631f2bb726c",
+  "reader_sha256": "278debc155869f3ed8383b86a79244384181737909de6855504f73391c89421c",
+  "description": "Full tensors and reported component variances at exactly the periods already used in the manuscript. No new selection or fitting.",
+  "data_citation": "https://doi.org/10.17611/DP/EMTF/USARRAY/TA"
+}

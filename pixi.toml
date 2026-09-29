@@ -1,0 +1,38 @@
+[workspace]
+name = "mt-tl"
+version = "1.0.0"
+description = "Reproducible environment for the magnetotelluric transmission line paper"
+authors = ["Dennies Bor"]
+channels = ["conda-forge"]
+platforms = ["linux-64"]
+
+# pixi supplies Python and uv. uv installs the pinned Python packages from
+# uv.lock into .venv. LaTeX (latexmk, pdflatex, bibtex) and poppler (pdftotext,
+# pdfunite) come from the system, see README.md.
+[dependencies]
+python = "3.12.*"
+uv = "==0.11.16"
+make = "*"
+
+[tasks]
+sync = "uv sync --frozen --extra test"
+test = { cmd = "uv run --frozen make test", depends-on = ["sync"] }
+validate = { cmd = "uv run --frozen make validate", depends-on = ["sync"] }
+numbers = { cmd = "uv run --frozen make numbers", depends-on = ["sync"] }
+notation = { cmd = "uv run --frozen make check-notation", depends-on = ["sync"] }
+figures = { cmd = "uv run --frozen make figures", depends-on = ["sync"] }
+paper = { cmd = "uv run --frozen make paper", depends-on = ["sync"] }
+export = { cmd = "uv run --frozen make export", depends-on = ["sync"] }
+study = { cmd = "uv run --frozen make study", depends-on = ["sync"] }
+source-study = { cmd = "uv run --frozen make source-study", depends-on = ["sync"] }
+budget-study = { cmd = "uv run --frozen make budget-study", depends-on = ["sync"] }
+audits = { cmd = "uv run --frozen make audits", depends-on = ["sync"] }
+kriging-study = { cmd = "uv run --frozen make kriging-study", depends-on = ["sync"] }
+kriging-sensitivity = { cmd = "uv run --frozen make kriging-sensitivity", depends-on = ["sync"] }
+clean = "make distclean"
+
+# uv builds .venv from the Python that pixi provides and never downloads one.
+[activation.env]
+UV_PYTHON = "$CONDA_PREFIX/bin/python"
+UV_PYTHON_DOWNLOADS = "never"
+VIRTUAL_ENV = "$PIXI_PROJECT_ROOT/.venv"

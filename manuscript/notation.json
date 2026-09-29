@@ -1,0 +1,731 @@
+{
+ "schema": 1,
+ "conventions": [
+  "Time dependence: $\\exp(+\\mathrm{i}\\omega t)$. Depth $z$ increases downward.",
+  "$Z=E_x/H_y$ in ohm. $E_x/B_y=Z/\\mu_0$.",
+  "Surface phase: $\\phi=\\arg Z$. Half-space depth phase: $\\phi_Q=-z/\\delta$.",
+  "$E_n^{\\downarrow}$ and $E_n^{\\uparrow}$ are electric amplitudes at the top of layer $n$.",
+  "Italic $T$ is period. Upright $\\mathrm{T}$ is tesla. Italic $C$ is the induction response. Upright $\\mathrm{C}$ is coulomb.",
+  "The impedance ratio uses either two harmonic amplitudes or two Fourier spectra with the same transform convention.",
+  "Covariance matrices use $\\boldsymbol{\\Sigma}$. Conductivity remains $\\sigma$, the induction response remains $C$, and the propagation constant remains $k$. The superscript $\\mathsf{T}$ denotes matrix transpose, distinct from period $T$."
+ ],
+ "entries": [
+  {
+   "group": "Fields and material properties",
+   "tokens": [
+    "\\mathbf{E}",
+    "E",
+    "E_x",
+    "E_y",
+    "E_z"
+   ],
+   "symbol": "\\mathbf{E},\\ E_x,E_y,E_z",
+   "meaning": "Electric field and its components",
+   "si_unit": "\\mathrm{V\\,m^{-1}}",
+   "convention": "$E_x,E_y$ are horizontal electric components, and $E_z$ is vertical. Plotted unit: mV/km."
+  },
+  {
+   "group": "Fields and material properties",
+   "tokens": [
+    "\\mathbf{B}",
+    "B",
+    "B_x",
+    "B_y",
+    "B_z"
+   ],
+   "symbol": "\\mathbf{B},\\ B_x,B_y,B_z",
+   "meaning": "Magnetic flux density and its components",
+   "si_unit": "\\mathrm{T}",
+   "convention": "$\\mathbf{B}=\\mu_0\\mathbf{H}$. Plotted unit: nT."
+  },
+  {
+   "group": "Fields and material properties",
+   "tokens": [
+    "\\mathbf{H}",
+    "H",
+    "H_x",
+    "H_y",
+    "H_z"
+   ],
+   "symbol": "\\mathbf{H},\\ H_x,H_y,H_z",
+   "meaning": "Magnetic field strength and its components",
+   "si_unit": "\\mathrm{A\\,m^{-1}}",
+   "convention": "Total local magnetic field, including the contribution induced in the ground."
+  },
+  {
+   "group": "Fields and material properties",
+   "tokens": [
+    "\\mathbf{J}",
+    "J",
+    "J_x"
+   ],
+   "symbol": "\\mathbf{J},\\ J_x",
+   "meaning": "Conduction current density",
+   "si_unit": "\\mathrm{A\\,m^{-2}}",
+   "convention": "$\\mathbf{J}=\\sigma\\mathbf{E}$."
+  },
+  {
+   "group": "Fields and material properties",
+   "tokens": [
+    "\\mathbf{J}_{\\mathrm{conduction}}",
+    "\\mathbf{J}_{\\mathrm{displacement}}"
+   ],
+   "symbol": "\\mathbf{J}_{\\mathrm{conduction}},\\ \\mathbf{J}_{\\mathrm{displacement}}",
+   "meaning": "Conduction and displacement current densities",
+   "si_unit": "\\mathrm{A\\,m^{-2}}",
+   "convention": "$\\mathbf{J}_{\\mathrm{conduction}}=\\sigma\\mathbf{E}$ and $\\mathbf{J}_{\\mathrm{displacement}}=\\partial\\mathbf{D}/\\partial t$."
+  },
+  {
+   "group": "Fields and material properties",
+   "tokens": [
+    "\\mathbf{D}",
+    "D"
+   ],
+   "symbol": "\\mathbf{D}",
+   "meaning": "Electric displacement field",
+   "si_unit": "\\mathrm{C\\,m^{-2}}",
+   "convention": "$\\mathbf{D}=\\epsilon\\mathbf{E}$."
+  },
+  {
+   "group": "Fields and material properties",
+   "tokens": [
+    "\\sigma",
+    "\\sigma_n"
+   ],
+   "symbol": "\\sigma,\\ \\sigma_n",
+   "meaning": "Electrical conductivity",
+   "si_unit": "\\mathrm{S\\,m^{-1}}",
+   "convention": "Positive, isotropic and constant within each layer in this derivation."
+  },
+  {
+   "group": "Fields and material properties",
+   "tokens": [
+    "\\rho",
+    "\\rho_n"
+   ],
+   "symbol": "\\rho,\\ \\rho_n",
+   "meaning": "Electrical resistivity",
+   "si_unit": "\\Omega\\,\\mathrm{m}",
+   "convention": "$\\rho_n=1/\\sigma_n$ in layer $n$."
+  },
+  {
+   "group": "Fields and material properties",
+   "tokens": [
+    "\\epsilon"
+   ],
+   "symbol": "\\epsilon",
+   "meaning": "Electric permittivity",
+   "si_unit": "\\mathrm{F\\,m^{-1}}",
+   "convention": "Displacement current is neglected where $\\omega\\epsilon/\\sigma\\ll1$."
+  },
+  {
+   "group": "Fields and material properties",
+   "tokens": [
+    "\\mu",
+    "\\mu_0"
+   ],
+   "symbol": "\\mu,\\ \\mu_0",
+   "meaning": "Magnetic permeability and free-space permeability",
+   "si_unit": "\\mathrm{H\\,m^{-1}}",
+   "convention": "The ground is taken to have $\\mu=\\mu_0$."
+  },
+  {
+   "group": "Coordinates, periods and layer amplitudes",
+   "tokens": [
+    "x",
+    "y",
+    "z"
+   ],
+   "symbol": "x,y,z",
+   "meaning": "Cartesian coordinates",
+   "si_unit": "\\mathrm{m}",
+   "convention": "$x$ and $y$ are horizontal. $z=0$ at the surface and increases downward."
+  },
+  {
+   "group": "Coordinates, periods and layer amplitudes",
+   "tokens": [
+    "\\zeta",
+    "h_n"
+   ],
+   "symbol": "\\zeta,\\ h_n",
+   "meaning": "Depth within layer and finite layer thickness",
+   "si_unit": "\\mathrm{m}",
+   "convention": "$\\zeta=0$ at the top of layer $n$ and $\\zeta=h_n$ at its base."
+  },
+  {
+   "group": "Coordinates, periods and layer amplitudes",
+   "tokens": [
+    "n",
+    "N"
+   ],
+   "symbol": "n,\\ N",
+   "meaning": "Layer index and total number of layers",
+   "si_unit": "1",
+   "convention": "Layer $1$ is uppermost. Layer $N$ is the terminating half space."
+  },
+  {
+   "group": "Coordinates, periods and layer amplitudes",
+   "tokens": [
+    "t",
+    "T"
+   ],
+   "symbol": "t,\\ T",
+   "meaning": "Time and oscillation period",
+   "si_unit": "\\mathrm{s}",
+   "convention": "$\\omega=2\\pi/T$."
+  },
+  {
+   "group": "Coordinates, periods and layer amplitudes",
+   "tokens": [
+    "\\omega"
+   ],
+   "symbol": "\\omega",
+   "meaning": "Angular frequency",
+   "si_unit": "\\mathrm{rad\\,s^{-1}}",
+   "convention": "$\\omega=2\\pi/T$."
+  },
+  {
+   "group": "Coordinates, periods and layer amplitudes",
+   "tokens": [
+    "k",
+    "k_n"
+   ],
+   "symbol": "k,\\ k_n",
+   "meaning": "Complex propagation constant",
+   "si_unit": "\\mathrm{m^{-1}}",
+   "convention": "$k^2=\\mathrm{i}\\omega\\mu\\sigma$, with $\\operatorname{Re}k>0$. The downward component varies as $\\exp(-kz)$."
+  },
+  {
+   "group": "Coordinates, periods and layer amplitudes",
+   "tokens": [
+    "\\delta"
+   ],
+   "symbol": "\\delta",
+   "meaning": "Skin depth",
+   "si_unit": "\\mathrm{m}",
+   "convention": "$\\delta=\\sqrt{2/(\\omega\\mu\\sigma)}$. A downward component decreases in amplitude by $\\mathrm{e}^{-1}$ over this depth."
+  },
+  {
+   "group": "Coordinates, periods and layer amplitudes",
+   "tokens": [
+    "E^{\\downarrow}",
+    "E^{\\uparrow}",
+    "E_n^{\\downarrow}",
+    "E_n^{\\uparrow}"
+   ],
+   "symbol": "E_n^{\\downarrow},\\ E_n^{\\uparrow}",
+   "meaning": "Downward and upward electric amplitudes at the layer top",
+   "si_unit": "\\mathrm{V\\,m^{-1}}",
+   "convention": "$E_n^{\\downarrow}\\exp(-k_n\\zeta)$ and $E_n^{\\uparrow}\\exp(+k_n\\zeta)$ are the two electric components at depth $\\zeta$ within layer $n$."
+  },
+  {
+   "group": "Coordinates, periods and layer amplitudes",
+   "tokens": [
+    "E_{n,b}^{\\downarrow}",
+    "E_{n,b}^{\\uparrow}"
+   ],
+   "symbol": "E_{n,b}^{\\downarrow},\\ E_{n,b}^{\\uparrow}",
+   "meaning": "Downward and upward electric amplitudes at the layer base",
+   "si_unit": "\\mathrm{V\\,m^{-1}}",
+   "convention": "$E_{n,b}^{\\downarrow}=E_n^{\\downarrow}\\exp(-k_nh_n)$ and $E_{n,b}^{\\uparrow}=E_n^{\\uparrow}\\exp(+k_nh_n)$."
+  },
+  {
+   "group": "Coordinates, periods and layer amplitudes",
+   "tokens": [
+    "E_b",
+    "H_b"
+   ],
+   "symbol": "E_b,\\ H_b",
+   "meaning": "Total tangential fields at an interface",
+   "si_unit": "\\mathrm{V\\,m^{-1}},\\ \\mathrm{A\\,m^{-1}}",
+   "convention": "Continuous across the interface under the stated boundary conditions."
+  },
+  {
+   "group": "Coordinates, periods and layer amplitudes",
+   "tokens": [
+    "E_0",
+    "B_0"
+   ],
+   "symbol": "E_0,\\ B_0",
+   "meaning": "Real surface electric or magnetic sinusoidal amplitude",
+   "si_unit": "\\mathrm{V\\,m^{-1}},\\ \\mathrm{T}",
+   "convention": "$E_x(0,t)=E_0\\cos(\\omega t)$ in the depth example. $B_y(t)=B_0\\cos(\\omega t)$ in the example of the surface response."
+  },
+  {
+   "group": "Coordinates, periods and layer amplitudes",
+   "tokens": [
+    "\\alpha"
+   ],
+   "symbol": "\\alpha",
+   "meaning": "Complex source multiplier",
+   "si_unit": "1",
+   "convention": "Dimensionless scaling of a reference forcing at fixed spatial geometry."
+  },
+  {
+   "group": "Coordinates, periods and layer amplitudes",
+   "tokens": [
+    "\\mathcal{E}_x",
+    "\\mathcal{H}_y"
+   ],
+   "symbol": "\\mathcal{E}_x,\\ \\mathcal{H}_y",
+   "meaning": "Fields for unit source multiplier",
+   "si_unit": "\\mathrm{V\\,m^{-1}},\\ \\mathrm{A\\,m^{-1}}",
+   "convention": "$E_x=\\alpha\\mathcal{E}_x$, $H_y=\\alpha\\mathcal{H}_y$."
+  },
+  {
+   "group": "Impedance, frequency response and delay",
+   "tokens": [
+    "Z",
+    "Z_n",
+    "Z_N",
+    "Z_1",
+    "Z_{\\text{surface}}"
+   ],
+   "symbol": "Z,\\ Z_n",
+   "meaning": "Scalar MT impedance and impedance at the top of a layer",
+   "si_unit": "\\Omega",
+   "convention": "$Z=E_x/H_y$. The surface impedance is $Z_1$."
+  },
+  {
+   "group": "Impedance, frequency response and delay",
+   "tokens": [
+    "\\eta",
+    "\\eta_n"
+   ],
+   "symbol": "\\eta,\\ \\eta_n",
+   "meaning": "Intrinsic impedance of a uniform medium",
+   "si_unit": "\\Omega",
+   "convention": "$\\eta=\\sqrt{\\mathrm{i}\\omega\\mu\\rho}$. It is also the characteristic impedance of the equivalent line."
+  },
+  {
+   "group": "Impedance, frequency response and delay",
+   "tokens": [
+    "\\mathbf{Z}",
+    "Z_{ij}",
+    "Z_{xx}",
+    "Z_{xy}",
+    "Z_{yx}",
+    "Z_{yy}"
+   ],
+   "symbol": "\\mathbf{Z},\\ Z_{ij}",
+   "meaning": "MT impedance tensor and its entries",
+   "si_unit": "\\Omega",
+   "convention": "$E_x=Z_{xx}H_x+Z_{xy}H_y$ and $E_y=Z_{yx}H_x+Z_{yy}H_y$."
+  },
+  {
+   "group": "Impedance, frequency response and delay",
+   "tokens": [
+    "i",
+    "j"
+   ],
+   "symbol": "i,j",
+   "meaning": "Horizontal tensor component indices",
+   "si_unit": "1",
+   "convention": "$i,j\\in\\{x,y\\}$. The imaginary unit is upright $\\mathrm{i}$."
+  },
+  {
+   "group": "Impedance, frequency response and delay",
+   "tokens": [
+    "Z/\\mu_0",
+    "Z_{ij}/\\mu_0"
+   ],
+   "symbol": "Z/\\mu_0,\\ Z_{ij}/\\mu_0",
+   "meaning": "Electric response per unit magnetic flux density",
+   "si_unit": "(\\mathrm{V/m})/\\mathrm{T}",
+   "convention": "Plotted units: (mV/km)/nT."
+  },
+  {
+   "group": "Impedance, frequency response and delay",
+   "tokens": [
+    "R_n"
+   ],
+   "symbol": "R_n",
+   "meaning": "Electric amplitude reflection coefficient at a layer base",
+   "si_unit": "1",
+   "convention": "$R_n=E_{n,b}^{\\uparrow}/E_{n,b}^{\\downarrow}$."
+  },
+  {
+   "group": "Impedance, frequency response and delay",
+   "tokens": [
+    "\\rho_a"
+   ],
+   "symbol": "\\rho_a",
+   "meaning": "Apparent resistivity",
+   "si_unit": "\\Omega\\,\\mathrm{m}",
+   "convention": "$\\rho_a=|Z|^2/(\\omega\\mu_0)$."
+  },
+  {
+   "group": "Impedance, frequency response and delay",
+   "tokens": [
+    "\\phi"
+   ],
+   "symbol": "\\phi",
+   "meaning": "Surface impedance phase",
+   "si_unit": "\\mathrm{rad}",
+   "convention": "$\\phi=\\arg Z$. For $\\phi>0$, $E_x$ leads $H_y$. Plotted unit: degrees."
+  },
+  {
+   "group": "Impedance, frequency response and delay",
+   "tokens": [
+    "C"
+   ],
+   "symbol": "C",
+   "meaning": "MT induction response of Schmucker and Weidelt",
+   "si_unit": "\\mathrm{m}",
+   "convention": "$C=Z/(\\mathrm{i}\\omega\\mu_0)$. Plotted unit: km."
+  },
+  {
+   "group": "Impedance, frequency response and delay",
+   "tokens": [
+    "C_{\\mathrm{GDS}}"
+   ],
+   "symbol": "C_{\\mathrm{GDS}}",
+   "meaning": "Response of geomagnetic depth sounding",
+   "si_unit": "\\mathrm{m}",
+   "convention": "Defined from vertical magnetic field and horizontal divergence. Requires horizontal source variation."
+  },
+  {
+   "group": "Impedance, frequency response and delay",
+   "tokens": [
+    "Q"
+   ],
+   "symbol": "Q",
+   "meaning": "Electric field at depth divided by its surface value",
+   "si_unit": "1",
+   "convention": "$Q=E_x(z)/E_x(0)$. In a half space, $Q=\\exp[-(1+\\mathrm{i})z/\\delta]$."
+  },
+  {
+   "group": "Impedance, frequency response and delay",
+   "tokens": [
+    "\\phi_Q"
+   ],
+   "symbol": "\\phi_Q",
+   "meaning": "Continuous phase of the depth response",
+   "si_unit": "\\mathrm{rad}",
+   "convention": "$\\phi_Q=-z/\\delta$ in a half space. The phase is continuous, including complete rotations."
+  },
+  {
+   "group": "Impedance, frequency response and delay",
+   "tokens": [
+    "\\tau_{\\mathrm{ph}}",
+    "\\tau_{\\mathrm{gr}}"
+   ],
+   "symbol": "\\tau_{\\mathrm{ph}},\\ \\tau_{\\mathrm{gr}}",
+   "meaning": "Phase delay and group delay of the depth response",
+   "si_unit": "\\mathrm{s}",
+   "convention": "$\\tau_{\\mathrm{ph}}=-\\phi_Q/\\omega$, $\\tau_{\\mathrm{gr}}=-\\partial\\phi_Q/\\partial\\omega$ at fixed physical depth."
+  },
+  {
+   "group": "Circuit analogy, data diagnostics and operators",
+   "tokens": [
+    "V",
+    "I"
+   ],
+   "symbol": "V,\\ I",
+   "meaning": "Voltage and current on the equivalent transmission line",
+   "si_unit": "\\mathrm{V},\\ \\mathrm{A}",
+   "convention": "The differential equations correspond to those for $E_x,H_y$. Each field equation carries one more factor of inverse length."
+  },
+  {
+   "group": "Circuit analogy, data diagnostics and operators",
+   "tokens": [
+    "Z'",
+    "Y'"
+   ],
+   "symbol": "Z',\\ Y'",
+   "meaning": "Series impedance and shunt admittance per unit length",
+   "si_unit": "\\Omega\\,\\mathrm{m^{-1}},\\ \\mathrm{S\\,m^{-1}}",
+   "convention": "$Z'=\\mathrm{i}\\omega\\mu$ and $Y'=\\sigma$. With displacement current, $Y'=\\sigma+\\mathrm{i}\\omega\\epsilon$."
+  },
+  {
+   "group": "Circuit analogy, data diagnostics and operators",
+   "tokens": [
+    "a"
+   ],
+   "symbol": "a",
+   "meaning": "Off diagonal magnitude asymmetry",
+   "si_unit": "1",
+   "convention": "Absolute difference between the two off diagonal magnitudes divided by their mean. Site values are medians over usable periods."
+  },
+  {
+   "group": "Circuit analogy, data diagnostics and operators",
+   "tokens": [
+    "s"
+   ],
+   "symbol": "s",
+   "meaning": "Impedance projection",
+   "si_unit": "\\Omega",
+   "convention": "$s=(Z_{xy}-Z_{yx})/2$, unchanged by rotation of the horizontal axes. It equals $Z$ for a layered Earth."
+  },
+  {
+   "group": "Circuit analogy, data diagnostics and operators",
+   "tokens": [
+    "\\mathbf{Z}_{\\mathrm{a}}"
+   ],
+   "symbol": "\\mathbf{Z}_{\\mathrm{a}}",
+   "meaning": "Antisymmetric projection of the impedance tensor",
+   "si_unit": "\\Omega",
+   "convention": "$\\mathbf{Z}_{\\mathrm{a}}=(\\mathbf{Z}-\\mathbf{Z}^{\\mathsf{T}})/2$, with diagonal entries zero and off diagonal entries $s$ and $-s$."
+  },
+  {
+   "group": "Circuit analogy, data diagnostics and operators",
+   "tokens": [
+    "Z_{\\mathrm{fit}}"
+   ],
+   "symbol": "Z_{\\mathrm{fit}}",
+   "meaning": "Impedance of the layered profile fitted to $s$",
+   "si_unit": "\\Omega",
+   "convention": "Evaluated at the retained periods of a site to form the sampled fit."
+  },
+  {
+   "group": "Circuit analogy, data diagnostics and operators",
+   "tokens": [
+    "\\varepsilon_{\\mathrm{vec}}"
+   ],
+   "symbol": "\\varepsilon_{\\mathrm{vec}}",
+   "meaning": "Vector error of a predicted horizontal field",
+   "si_unit": "1",
+   "convention": "Root of the summed squared vector difference over the summed squared reference, Equation~\\ref{eq:vector-error}. Plotted in per cent."
+  },
+  {
+   "group": "Circuit analogy, data diagnostics and operators",
+   "tokens": [
+    "u_{ij}"
+   ],
+   "symbol": "u_{ij}",
+   "meaning": "Standard error of each part of an impedance entry",
+   "si_unit": "\\Omega",
+   "convention": "$u_{ij}=\\sqrt{\\operatorname{VAR}(Z_{ij})/2}$ after conversion to the $E/H$ convention. Used for the amplitude and approximate phase error bars."
+  },
+  {
+   "group": "Circuit analogy, data diagnostics and operators",
+   "tokens": [
+    "\\operatorname{VAR}(Z_{ij})",
+    "\\operatorname{VAR}(s)"
+   ],
+   "symbol": "\\operatorname{VAR}(Z_{ij}),\\ \\operatorname{VAR}(s)",
+   "meaning": "Reported variance of an impedance entry and variance assigned to the projection",
+   "si_unit": "\\Omega^2",
+   "convention": "Variance of the complex estimate, the mean squared modulus of its error. The real and imaginary parts each carry half. $\\operatorname{VAR}(s)=[\\operatorname{VAR}(Z_{xy})+\\operatorname{VAR}(Z_{yx})]/4$."
+  },
+  {
+   "group": "Circuit analogy, data diagnostics and operators",
+   "tokens": [
+    "\\mathcal{F}",
+    "\\mathcal{F}^{-1}"
+   ],
+   "symbol": "\\mathcal{F},\\ \\mathcal{F}^{-1}",
+   "meaning": "Fourier transform and inverse transform",
+   "si_unit": "\\text{operator}",
+   "convention": "The inverse reconstructs time dependence with $\\exp(+\\mathrm{i}\\omega t)$."
+  },
+  {
+   "group": "Circuit analogy, data diagnostics and operators",
+   "tokens": [
+    "\\ii",
+    "\\mathrm{i}"
+   ],
+   "symbol": "\\mathrm{i}",
+   "meaning": "Imaginary unit",
+   "si_unit": "1",
+   "convention": "$\\mathrm{i}^2=-1$."
+  },
+  {
+   "group": "Circuit analogy, data diagnostics and operators",
+   "tokens": [
+    "\\ee",
+    "\\mathrm{e}"
+   ],
+   "symbol": "\\mathrm{e}",
+   "meaning": "Base of the natural exponential",
+   "si_unit": "1",
+   "convention": "$\\mathrm{e}=2.71828\\ldots$."
+  },
+  {
+   "group": "Conductivity inference and spatial prediction",
+   "tokens": [
+    "\\mathbf{r}_p",
+    "\\mathbf{r}_*"
+   ],
+   "symbol": "\\mathbf{r}_p,\\ \\mathbf{r}_*",
+   "meaning": "Site positions",
+   "si_unit": "\\mathrm{m}",
+   "convention": "$p$ denotes a retained site and $*$ an unobserved target, both on the same sphere."
+  },
+  {
+   "group": "Conductivity inference and spatial prediction",
+   "tokens": [
+    "p",
+    "q",
+    "M"
+   ],
+   "symbol": "p,q,\\ M",
+   "meaning": "Retained site indices and count",
+   "si_unit": "1",
+   "convention": "$p,q=1,\\ldots,M$. Layers use $n=1,\\ldots,N$."
+  },
+  {
+   "group": "Conductivity inference and spatial prediction",
+   "tokens": [
+    "\\sigma_{\\mathrm{ref}}"
+   ],
+   "symbol": "\\sigma_{\\mathrm{ref}}",
+   "meaning": "Conductivity reference",
+   "si_unit": "\\mathrm{S\\,m^{-1}}",
+   "convention": "$\\sigma_{\\mathrm{ref}}=1\\,\\mathrm{S\\,m^{-1}}$ makes the logarithm dimensionless."
+  },
+  {
+   "group": "Conductivity inference and spatial prediction",
+   "tokens": [
+    "m_{pn}",
+    "\\mathbf{m}_p",
+    "\\widehat{\\mathbf{m}}_p",
+    "\\widehat{\\mathbf{m}}_*",
+    "\\widehat{\\mathbf{m}}_{\\mathrm{ret}}"
+   ],
+   "symbol": "m_{pn},\\ \\mathbf{m}_p",
+   "meaning": "Log conductivity and profile vector",
+   "si_unit": "1",
+   "convention": "$m_{pn}=\\log_{10}[\\sigma_n(\\mathbf{r}_p)/\\sigma_{\\mathrm{ref}}]$. Hats denote estimates. The subscript $\\mathrm{ret}$ denotes stacked retained profiles."
+  },
+  {
+   "group": "Conductivity inference and spatial prediction",
+   "tokens": [
+    "\\mathbf{e}_p",
+    "\\mathcal{N}"
+   ],
+   "symbol": "\\mathbf{e}_p,\\ \\mathcal{N}",
+   "meaning": "Error of a local fit as an observation of the latent profile, and the Gaussian distribution",
+   "si_unit": "1",
+   "convention": "$\\mathbf{e}_p\\sim\\mathcal{N}(\\mathbf{0},\\boldsymbol{\\Sigma}_{\\mathrm{inv},p})$ in Equation~\\ref{eq:local-observation}."
+  },
+  {
+   "group": "Conductivity inference and spatial prediction",
+   "tokens": [
+    "\\mathbf{W}_p"
+   ],
+   "symbol": "\\mathbf{W}_p",
+   "meaning": "Kriging weight matrix",
+   "si_unit": "1",
+   "convention": "An $N\\times N$ matrix for site $p$, with $\\sum_{p=1}^{M}\\mathbf{W}_p=\\mathsf{I}_N$."
+  },
+  {
+   "group": "Conductivity inference and spatial prediction",
+   "tokens": [
+    "\\mathsf{I}_N",
+    "\\mathsf{U}"
+   ],
+   "symbol": "\\mathsf{I}_N,\\ \\mathsf{U}",
+   "meaning": "Identity and mean design matrices",
+   "si_unit": "1",
+   "convention": "$\\mathsf{I}_N$ is the $N\\times N$ identity. $\\mathsf{U}$ stacks $M$ copies vertically. Superscript $\\mathsf{T}$ denotes transpose."
+  },
+  {
+   "group": "Conductivity inference and spatial prediction",
+   "tokens": [
+    "\\boldsymbol{\\beta}"
+   ],
+   "symbol": "\\boldsymbol{\\beta}",
+   "meaning": "Spatial mean of log conductivity",
+   "si_unit": "1",
+   "convention": "One unknown constant per layer within each target neighbourhood. A hat denotes its estimate."
+  },
+  {
+   "group": "Conductivity inference and spatial prediction",
+   "tokens": [
+    "d",
+    "d_{pq}",
+    "d_{*p}",
+    "\\ell"
+   ],
+   "symbol": "d_{pq},\\ d_{*p},\\ \\ell",
+   "meaning": "Site separations and correlation length",
+   "si_unit": "\\mathrm{m}",
+   "convention": "Chord distances between sites, or between target and site. Distances and $\\ell$ use the same unit."
+  },
+  {
+   "group": "Conductivity inference and spatial prediction",
+   "tokens": [
+    "\\psi_\\ell"
+   ],
+   "symbol": "\\psi_\\ell(d)",
+   "meaning": "Spatial correlation",
+   "si_unit": "1",
+   "convention": "Mat\\'ern correlation with smoothness $3/2$."
+  },
+  {
+   "group": "Conductivity inference and spatial prediction",
+   "tokens": [
+    "\\nu_{\\mathrm{nug}}"
+   ],
+   "symbol": "\\nu_{\\mathrm{nug}}",
+   "meaning": "Relative process nugget",
+   "si_unit": "1",
+   "convention": "$\\nu_{\\mathrm{nug}}=0.1$ multiplies $\\boldsymbol{\\Sigma}_{\\mathrm{depth}}$ to represent unresolved spatial variability."
+  },
+  {
+   "group": "Conductivity inference and spatial prediction",
+   "tokens": [
+    "\\boldsymbol{\\Sigma}_{\\mathrm{inv},p}",
+    "\\boldsymbol{\\Sigma}_{\\mathrm{depth}}"
+   ],
+   "symbol": "\\boldsymbol{\\Sigma}_{\\mathrm{inv},p},\\ \\boldsymbol{\\Sigma}_{\\mathrm{depth}}",
+   "meaning": "Inversion and depth covariances",
+   "si_unit": "1",
+   "convention": "$N\\times N$ matrices for the local inversion at site $p$ and the spatial process across layers."
+  },
+  {
+   "group": "Conductivity inference and spatial prediction",
+   "tokens": [
+    "\\boldsymbol{\\Sigma}_{\\mathrm{ret}}",
+    "\\boldsymbol{\\Sigma}_{*\\mathrm{ret}}"
+   ],
+   "symbol": "\\boldsymbol{\\Sigma}_{\\mathrm{ret}},\\ \\boldsymbol{\\Sigma}_{*\\mathrm{ret}}",
+   "meaning": "Retained and target cross covariances",
+   "si_unit": "1",
+   "convention": "The $MN\\times MN$ retained covariance includes inversion uncertainty. The target cross covariance is $N\\times MN$."
+  },
+  {
+   "group": "Conductivity inference and spatial prediction",
+   "tokens": [
+    "\\boldsymbol{\\Sigma}_{\\mathrm{prior}}",
+    "\\boldsymbol{\\Sigma}_{\\mathrm{pred}}",
+    "\\boldsymbol{\\Sigma}_{\\beta}"
+   ],
+   "symbol": "\\boldsymbol{\\Sigma}_{\\mathrm{prior}},\\ \\boldsymbol{\\Sigma}_{\\mathrm{pred}},\\ \\boldsymbol{\\Sigma}_{\\beta}",
+   "meaning": "Prior, prediction and mean covariances",
+   "si_unit": "1",
+   "convention": "$N\\times N$ matrices. Prediction uncertainty includes mean estimation and the process nugget, but no target measurement noise."
+  },
+  {
+   "group": "Conductivity inference and spatial prediction",
+   "tokens": [
+    "\\mathsf{A}_*"
+   ],
+   "symbol": "\\mathsf{A}_*",
+   "meaning": "Mean correction matrix",
+   "si_unit": "1",
+   "convention": "$\\mathsf{A}_*=\\mathsf{I}_N-\\boldsymbol{\\Sigma}_{*\\mathrm{ret}}\\boldsymbol{\\Sigma}_{\\mathrm{ret}}^{-1}\\mathsf{U}$."
+  }
+ ],
+ "reserved": [
+  {
+   "tokens": [
+    "G"
+   ],
+   "symbol": "G",
+   "meaning": "Electrical conductance",
+   "si_unit": "\\mathrm{S}",
+   "convention": "Reserve $G$ for conductance. Write the response of the electric field to the magnetic flux density as $Z/\\mu_0$."
+  },
+  {
+   "tokens": [
+    "G'"
+   ],
+   "symbol": "G'",
+   "meaning": "Conductance per unit length",
+   "si_unit": "\\mathrm{S\\,m^{-1}}",
+   "convention": "Reserved for a future general transmission-line expansion. The present derivation uses $\\sigma$ directly."
+  }
+ ]
+}

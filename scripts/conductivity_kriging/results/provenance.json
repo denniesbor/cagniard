@@ -1,0 +1,39 @@
+{
+  "packages": {
+    "numpy": "2.4.3",
+    "scipy": "1.17.1",
+    "pandas": "3.0.1",
+    "matplotlib": "3.10.8"
+  },
+  "study_sources": {
+    "reporting.py": "10dc1c5868055269b91cbdffb3022f3400d7e74bda624220faf32dff950559ab",
+    "extremes.py": "6ef7a61068d0af37e6daea8cb6628fd2ffb3acd46c3b432d186622b499a41c62",
+    "tests.py": "671ad205d2acb9c96e2cde3ed2656db79b3501afca6749290b46a99aa3b364b9",
+    "regional_reporting.py": "8076da204a33dc90ce2c3aded4f85f509cee510ac4187591f35a1bcd8815ca2a",
+    "kriging.py": "f6e809aa23d7937ee6d50fe86c6b24ee1feabb7c0150914b6556ca4a96e1c32f",
+    "inputs.py": "62aa08bdf47eb85b143aca2c6f9f4fb0c2799c07d60a2e810eafa54ec8c460ca",
+    "run.py": "54c7a8de38ca75ccaa79126a08f22bf8e60c2bb825f90be9300cab2a06c5aa67",
+    "profile_figures.py": "99ab793d7ed0902df6cd31e7ed060583ef81f8cae8174bb0ea4b39b678037f02",
+    "models.py": "b9d2288ee33597ee21a434167d47b6e9f0a102a16c2185e06d928c188d35e7f4",
+    "regional_audit.py": "1d541c73daa562d9eb367cf83f48e57c927cc300eb57ac646f788bd8ee3023fb",
+    "sensitivity.py": "a96f4362f7d72687e00d3ee83bdc06c43550d30b3921d862be796b08b2053bde",
+    "regional.py": "1024110840b2e182b32d433f8805844dafea157ca0a482f470c958158021f523",
+    "synthetic.py": "9bf0f2e3008e7ad6024b8eba54e73ac5e07579822141cc575162a7c6bec41028"
+  },
+  "input_files": {
+    "product_inventory.csv": "ca4238d8d26bf47c01f9d20382cc19e1de65dad6b46b0fd1d091acaecd638bf3",
+    "selection.json": "5476861ef4aa7f75a47f6a116e06b9459d399d5f3b2bae3520d61b85882e6178",
+    "sources.json": "fbb06b84f5a348cb08def93a65461291e823f4fdce1935d0a44d019ab58e6604",
+    "native_observations.npz": "4bc887f41eceb2e6ecb44a7ed3a71af022ed64498b305db9ea5b8f3d25086641",
+    "network_sites.csv": "93e1a8f11d841d39a25d955e1ffc6a19cdc20ed4cb14fbd1953fdfa9aca5d5c9"
+  },
+  "conditional_generator_initial_state": {
+    "bit_generator": "PCG64",
+    "state": {
+      "state": 125417557740950285181903333073843181412,
+      "inc": 33959967711503769967977829395840340279
+    },
+    "has_uint32": 0,
+    "uinteger": 0
+  }
+}

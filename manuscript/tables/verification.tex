@@ -1,0 +1,24 @@
+\begin{tabular}{@{}llrrl@{}}
+\toprule
+Check & Reference & Tolerance & Deviation & Within tolerance \\
+\midrule
+Half space apparent resistivity & $\rho_a=\rho$ & $10^{-14}$ & $4.1 \times 10^{-16}$ & yes \\
+Half space impedance phase & $45^\circ$ & $10^{-12}$ & $0$ & yes \\
+Half space C response & $C=\delta(1-i)/2$ & $10^{-14}$ & $2.7 \times 10^{-16}$ & yes \\
+Recursion against layer matrices & identical & $10^{-12}$ & $7.0 \times 10^{-16}$ & yes \\
+Layer of vanishing thickness & half space below & $10^{-6}$ & $9.1 \times 10^{-7}$ & yes \\
+Uniform layer split in two & unsplit half space & $10^{-13}$ & $4.0 \times 10^{-16}$ & yes \\
+Layer of 11 skin depths & $\eta_1+O(e^{-2h/\delta})$ & $10^{-8}$ & $2.8 \times 10^{-10}$ & yes \\
+Short period limit & $\rho_a\to\rho_1$ & $10^{-9}$ & $7.1 \times 10^{-16}$ & yes \\
+Long period limit & $\rho_a\to\rho_N$ & $10^{-2}$ & $2.0 \times 10^{-3}$ & yes \\
+Half space depth profile & $e^{-(1+i)z/\delta}$ & $10^{-13}$ & $2.3 \times 10^{-16}$ & yes \\
+Surface ratio from the profile & recursion & $10^{-13}$ & $2.2 \times 10^{-16}$ & yes \\
+Tangential fields at an interface & continuous & $10^{-6}$ & $10^{-7}$ & yes \\
+Driven sinusoid amplitude & $|Z|B_0/\mu_0$ & $10^{-7}$ & $3.6 \times 10^{-10}$ & yes \\
+Driven sinusoid phase & $\arg Z$ & $10^{-7}$ & $3.7 \times 10^{-10}$ & yes \\
+Impedance comparison & Independent recursion & $10^{-12}$ & $1.1 \times 10^{-15}$ & yes \\
+Time series comparison & Independent convolution & $10^{-12}$ & $2.8 \times 10^{-15}$ & yes \\
+Field conversion, broadband & identical electric fields & $10^{-2}$ & $6.3 \times 10^{-5}$ & yes \\
+Field conversion, 1 min sampling & identical electric fields & $10^{-2}$ & $2.0 \times 10^{-3}$ & yes \\
+\bottomrule
+\end{tabular}

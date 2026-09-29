@@ -1,0 +1,31 @@
+{
+  "input_sha256": {
+    "scripts/conductivity_kriging/data/product_inventory.csv": "ca4238d8d26bf47c01f9d20382cc19e1de65dad6b46b0fd1d091acaecd638bf3",
+    "scripts/conductivity_kriging/data/selection.json": "5476861ef4aa7f75a47f6a116e06b9459d399d5f3b2bae3520d61b85882e6178",
+    "scripts/conductivity_kriging/data/sources.json": "fbb06b84f5a348cb08def93a65461291e823f4fdce1935d0a44d019ab58e6604",
+    "scripts/conductivity_kriging/data/native_observations.npz": "4bc887f41eceb2e6ecb44a7ed3a71af022ed64498b305db9ea5b8f3d25086641",
+    "scripts/conductivity_kriging/data/network_sites.csv": "93e1a8f11d841d39a25d955e1ffc6a19cdc20ed4cb14fbd1953fdfa9aca5d5c9",
+    "scripts/conductivity_kriging/results/local_profiles.npz": "9e1f699bdf7a3871a033cf0518301904ea60ce20433830a27788314e98ec1783",
+    "scripts/conductivity_kriging/results/local_fits.csv": "318c7c37c6540b33fd47ac271ac1696d3eaccacea85710403189959fc651134b",
+    "scripts/conductivity_kriging/results/validation.csv": "cbdc014682d1fbb516c08eaf510f22e1955a0290510c306be377baafa2cd8134",
+    "scripts/conductivity_kriging/results/configuration.json": "d3fcfafd93f49ac39467cea5ee0f58ddaa21cd3c27f5169b16214f0b35abb3cd",
+    "scripts/conductivity_kriging/models.py": "b9d2288ee33597ee21a434167d47b6e9f0a102a16c2185e06d928c188d35e7f4",
+    "scripts/conductivity_kriging/kriging.py": "f6e809aa23d7937ee6d50fe86c6b24ee1feabb7c0150914b6556ca4a96e1c32f",
+    "scripts/conductivity_kriging/run.py": "54c7a8de38ca75ccaa79126a08f22bf8e60c2bb825f90be9300cab2a06c5aa67",
+    "scripts/conductivity_kriging/regional.py": "1024110840b2e182b32d433f8805844dafea157ca0a482f470c958158021f523"
+  },
+  "packages": {
+    "numpy": "2.4.3",
+    "scipy": "1.17.1",
+    "pandas": "3.0.1",
+    "shapely": "2.0.7",
+    "cartopy": "0.25.0"
+  },
+  "output_sha256": {
+    "validation.csv": "ac4943336a59a66dde51a81488b668c3f5646b1bc10cb5937b1ffbe4579ab8fb",
+    "membership.csv": "3a225e7968d1b74ffeb8eea1fc63e0011c89d14a56c0875d25d0894f7e6c29ff",
+    "training_sites.csv": "27c8105dcac1e324a76ea95ba46465a1e2f06b5000e3cea95d933f878f158bd8",
+    "predictions.npz": "498b81a0ab91d718ee9d0ea909f233708b14b5b8da2578238629abac2e181ce8",
+    "configuration.json": "c7105267b2909962270ff8b0686686f0645c574426dc137fc2a1f8e93fdf3a9f"
+  }
+}

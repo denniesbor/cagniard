@@ -1,0 +1,19 @@
+{
+  "conductivity": "Known smooth depth anomaly with a lateral boundary at x=0 km",
+  "source_model": "Independent 1-D layered responses at each location, not a 2-D electromagnetic solution",
+  "observation_noise": "3% complex scalar real/imaginary components",
+  "observed_x_km": [
+    -210.0,
+    -175.0,
+    -140.0,
+    -105.0,
+    -70.0,
+    70.0,
+    105.0,
+    140.0,
+    175.0,
+    210.0
+  ],
+  "geological_information": "Exact boundary supplied only in the controlled boundary-informed case",
+  "between_domain_covariance_fraction": 0.25
+}

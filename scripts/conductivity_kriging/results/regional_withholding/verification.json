@@ -1,0 +1,18 @@
+{
+  "verified_predictions": 149,
+  "regions": 6,
+  "examples_per_region": 10,
+  "checks": [
+    "Input and computation hashes",
+    "All sites within the distance gap evaluated",
+    "Complete regional exclusion and 1 km proximity guard",
+    "24 nearest eligible profiles",
+    "Recomputed kriging means and covariances",
+    "Positive conditional covariance",
+    "Recomputed scalar and tensor errors",
+    "Finite ordered response ranges",
+    "Recomputed response coverage",
+    "Matched single-site baselines",
+    "Actual training sites and use counts"
+  ]
+}

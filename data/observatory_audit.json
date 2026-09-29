@@ -1,0 +1,329 @@
+{
+  "days": [
+    "20240510",
+    "20240511"
+  ],
+  "stations": [
+    {
+      "code": "BLC",
+      "days": [
+        {
+          "file": "blc20240510vmin.min",
+          "data_type": "Variation",
+          "source": "Geological Survey of Canada (GSC)"
+        },
+        {
+          "file": "blc20240511vmin.min",
+          "data_type": "Variation",
+          "source": "Geological Survey of Canada (GSC)"
+        }
+      ]
+    },
+    {
+      "code": "BRD",
+      "days": [
+        {
+          "file": "brd20240510vmin.min",
+          "data_type": "Variation",
+          "source": "Geological Survey of Canada (GSC)"
+        },
+        {
+          "file": "brd20240511vmin.min",
+          "data_type": "Variation",
+          "source": "Geological Survey of Canada (GSC)"
+        }
+      ]
+    },
+    {
+      "code": "BRW",
+      "days": [
+        {
+          "file": "brw20240510dmin.min",
+          "data_type": "Definitive",
+          "source": "USGS"
+        },
+        {
+          "file": "brw20240511dmin.min",
+          "data_type": "Definitive",
+          "source": "USGS"
+        }
+      ]
+    },
+    {
+      "code": "CBB",
+      "days": [
+        {
+          "file": "cbb20240510vmin.min",
+          "data_type": "Variation",
+          "source": "Geological Survey of Canada (GSC)"
+        },
+        {
+          "file": "cbb20240511vmin.min",
+          "data_type": "Variation",
+          "source": "Geological Survey of Canada (GSC)"
+        }
+      ]
+    },
+    {
+      "code": "CMO",
+      "days": [
+        {
+          "file": "cmo20240510dmin.min",
+          "data_type": "Definitive",
+          "source": "USGS"
+        },
+        {
+          "file": "cmo20240511dmin.min",
+          "data_type": "Definitive",
+          "source": "USGS"
+        }
+      ]
+    },
+    {
+      "code": "DED",
+      "days": [
+        {
+          "file": "ded20240510pmin.min",
+          "data_type": "Provisional",
+          "source": "United States Geological Survey (USGS)"
+        },
+        {
+          "file": "ded20240511pmin.min",
+          "data_type": "Provisional",
+          "source": "United States Geological Survey (USGS)"
+        }
+      ]
+    },
+    {
+      "code": "FCC",
+      "days": [
+        {
+          "file": "fcc20240510vmin.min",
+          "data_type": "Variation",
+          "source": "Geological Survey of Canada (GSC)"
+        },
+        {
+          "file": "fcc20240511vmin.min",
+          "data_type": "Variation",
+          "source": "Geological Survey of Canada (GSC)"
+        }
+      ]
+    },
+    {
+      "code": "FRN",
+      "days": [
+        {
+          "file": "frn20240510qmin.min",
+          "data_type": "quasi-definitive",
+          "source": "United States Geological Survey (USGS)"
+        },
+        {
+          "file": "frn20240511qmin.min",
+          "data_type": "quasi-definitive",
+          "source": "United States Geological Survey (USGS)"
+        }
+      ]
+    },
+    {
+      "code": "GUA",
+      "days": [
+        {
+          "file": "gua20240510qmin.min",
+          "data_type": "quasi-definitive",
+          "source": "United States Geological Survey (USGS)"
+        },
+        {
+          "file": "gua20240511qmin.min",
+          "data_type": "quasi-definitive",
+          "source": "United States Geological Survey (USGS)"
+        }
+      ]
+    },
+    {
+      "code": "HON",
+      "days": [
+        {
+          "file": "hon20240510vmin.min",
+          "data_type": "Variation",
+          "source": "United States Geological Survey (USGS)"
+        },
+        {
+          "file": "hon20240511vmin.min",
+          "data_type": "Variation",
+          "source": "United States Geological Survey (USGS)"
+        }
+      ]
+    },
+    {
+      "code": "IQA",
+      "days": [
+        {
+          "file": "iqa20240510vmin.min",
+          "data_type": "Variation",
+          "source": "Geological Survey of Canada (GSC)"
+        },
+        {
+          "file": "iqa20240511vmin.min",
+          "data_type": "Variation",
+          "source": "Geological Survey of Canada (GSC)"
+        }
+      ]
+    },
+    {
+      "code": "NEW",
+      "days": [
+        {
+          "file": "new20240510dmin.min",
+          "data_type": "Definitive",
+          "source": "USGS"
+        },
+        {
+          "file": "new20240511dmin.min",
+          "data_type": "Definitive",
+          "source": "USGS"
+        }
+      ]
+    },
+    {
+      "code": "OTT",
+      "days": [
+        {
+          "file": "ott20240510vmin.min",
+          "data_type": "Variation",
+          "source": "Geological Survey of Canada (GSC)"
+        },
+        {
+          "file": "ott20240511vmin.min",
+          "data_type": "Variation",
+          "source": "Geological Survey of Canada (GSC)"
+        }
+      ]
+    },
+    {
+      "code": "RES",
+      "days": [
+        {
+          "file": "res20240510vmin.min",
+          "data_type": "Variation",
+          "source": "Geological Survey of Canada (GSC)"
+        },
+        {
+          "file": "res20240511vmin.min",
+          "data_type": "Variation",
+          "source": "Geological Survey of Canada (GSC)"
+        }
+      ]
+    },
+    {
+      "code": "SHU",
+      "days": [
+        {
+          "file": "shu20240510dmin.min",
+          "data_type": "Definitive",
+          "source": "USGS"
+        },
+        {
+          "file": "shu20240511dmin.min",
+          "data_type": "Definitive",
+          "source": "USGS"
+        }
+      ]
+    },
+    {
+      "code": "SIT",
+      "days": [
+        {
+          "file": "sit20240510qmin.min",
+          "data_type": "quasi-definitive",
+          "source": "United States Geological Survey (USGS)"
+        },
+        {
+          "file": "sit20240511qmin.min",
+          "data_type": "quasi-definitive",
+          "source": "United States Geological Survey (USGS)"
+        }
+      ]
+    },
+    {
+      "code": "SJG",
+      "days": [
+        {
+          "file": "sjg20240510qmin.min",
+          "data_type": "quasi-definitive",
+          "source": "United States Geological Survey (USGS)"
+        },
+        {
+          "file": "sjg20240511qmin.min",
+          "data_type": "quasi-definitive",
+          "source": "United States Geological Survey (USGS)"
+        }
+      ]
+    },
+    {
+      "code": "STJ",
+      "days": [
+        {
+          "file": "stj20240510vmin.min",
+          "data_type": "Variation",
+          "source": "Geological Survey of Canada (GSC)"
+        },
+        {
+          "file": "stj20240511vmin.min",
+          "data_type": "Variation",
+          "source": "Geological Survey of Canada (GSC)"
+        }
+      ]
+    },
+    {
+      "code": "TUC",
+      "days": [
+        {
+          "file": "tuc20240510qmin.min",
+          "data_type": "quasi-definitive",
+          "source": "United States Geological Survey (USGS)"
+        },
+        {
+          "file": "tuc20240511qmin.min",
+          "data_type": "quasi-definitive",
+          "source": "United States Geological Survey (USGS)"
+        }
+      ]
+    },
+    {
+      "code": "VIC",
+      "days": [
+        {
+          "file": "vic20240510vmin.min",
+          "data_type": "Variation",
+          "source": "Geological Survey of Canada (GSC)"
+        },
+        {
+          "file": "vic20240511vmin.min",
+          "data_type": "Variation",
+          "source": "Geological Survey of Canada (GSC)"
+        }
+      ]
+    },
+    {
+      "code": "YKC",
+      "days": [
+        {
+          "file": "ykc20240510vmin.min",
+          "data_type": "Variation",
+          "source": "Geological Survey of Canada (GSC)"
+        },
+        {
+          "file": "ykc20240511vmin.min",
+          "data_type": "Variation",
+          "source": "Geological Survey of Canada (GSC)"
+        }
+      ]
+    }
+  ],
+  "data_types": {
+    "definitive": 4,
+    "provisional": 1,
+    "quasi-definitive": 5,
+    "variation": 11
+  }
+}

@@ -1,0 +1,24 @@
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Median error (\si{\percent})} & Targets & \multicolumn{2}{c}{Coverage (\si{\percent})} \\
+\cmidrule(lr){2-3}\cmidrule(l){5-6}
+Setting & $s$ & All entries & factor $\ge100$ & Mean & Regions \\
+\midrule
+Settings used in the main text & 57.3 & 75.7 & 11 & 82.5 & 63.7--98.4 \\
+Process nugget \num{0.05} & 58.2 & 73.2 & 8 & 84.9 & 71.9--97.0 \\
+Process nugget \num{0.2} & 55.3 & 74.1 & 9 & 79.7 & 65.6--98.1 \\
+Sample covariance between depths only & 56.6 & 72.5 & 7 & 91.1 & 86.5--98.7 \\
+Smooth covariance between depths only & 57.5 & 74.0 & 11 & 82.0 & 64.6--98.8 \\
+Standard deviation floor \num{0.1} & 57.3 & 75.7 & 11 & 82.5 & 63.7--98.4 \\
+Standard deviation floor \num{0.4} & 56.9 & 75.7 & 11 & 82.2 & 63.7--96.5 \\
+Correlation length fixed at \SI{100}{\kilo\metre} & 55.2 & 72.7 & 12 & 85.9 & 77.5--98.5 \\
+Correlation length fixed at \SI{400}{\kilo\metre} & 57.8 & 72.8 & 9 & 65.2 & 50.5--81.8 \\
+Mean inversion covariance removed from sample covariance & 53.0 & 72.9 & 9 & 83.9 & 64.5--98.4 \\
+Inversion covariance omitted & 57.2 & 72.9 & 11 & 82.8 & 62.6--97.9 \\
+Prior adjacent standard deviation \num{0.5} & 57.0 & 73.2 & 11 & 81.6 & 63.0--98.2 \\
+Prior adjacent standard deviation \num{1.5} & 53.8 & 73.8 & 9 & 84.2 & 66.9--99.4 \\
+\addlinespace
+Baseline: nearest retained profile & 63.5 & 76.8 & 22 &  &  \\
+Baseline: mean of the retained profiles & 59.1 & 72.7 & 7 &  &  \\
+\bottomrule
+\end{tabular}

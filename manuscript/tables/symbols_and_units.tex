@@ -1,0 +1,90 @@
+\begingroup
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{@{}p{0.25\textwidth}p{0.17\textwidth}p{\dimexpr0.58\textwidth-4\tabcolsep\relax}@{}}
+\caption{Symbols and SI units.}\label{tab:symbols}\\
+\toprule
+Symbol & SI unit & Meaning and convention \\
+\midrule
+\endfirsthead
+\multicolumn{3}{l}{\tablename~\thetable{} (continued)}\\
+\toprule
+Symbol & SI unit & Meaning and convention \\
+\midrule
+\endhead
+\midrule
+\multicolumn{3}{r}{Continued on next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\multicolumn{3}{@{}l}{\textbf{Fields and material properties}}\\*
+$\mathbf{E},\ E_x,E_y,E_z$ & $\mathrm{V\,m^{-1}}$ & Electric field and its components. $E_x,E_y$ are horizontal electric components, and $E_z$ is vertical. Plotted unit: mV/km. \\
+$\mathbf{B},\ B_x,B_y,B_z$ & $\mathrm{T}$ & Magnetic flux density and its components. $\mathbf{B}=\mu_0\mathbf{H}$. Plotted unit: nT. \\
+$\mathbf{H},\ H_x,H_y,H_z$ & $\mathrm{A\,m^{-1}}$ & Magnetic field strength and its components. Total local magnetic field, including the contribution induced in the ground. \\
+$\mathbf{J},\ J_x$ & $\mathrm{A\,m^{-2}}$ & Conduction current density. $\mathbf{J}=\sigma\mathbf{E}$. \\
+$\mathbf{J}_{\mathrm{conduction}},\ \mathbf{J}_{\mathrm{displacement}}$ & $\mathrm{A\,m^{-2}}$ & Conduction and displacement current densities. $\mathbf{J}_{\mathrm{conduction}}=\sigma\mathbf{E}$ and $\mathbf{J}_{\mathrm{displacement}}=\partial\mathbf{D}/\partial t$. \\
+$\mathbf{D}$ & $\mathrm{C\,m^{-2}}$ & Electric displacement field. $\mathbf{D}=\epsilon\mathbf{E}$. \\
+$\sigma,\ \sigma_n$ & $\mathrm{S\,m^{-1}}$ & Electrical conductivity. Positive, isotropic and constant within each layer in this derivation. \\
+$\rho,\ \rho_n$ & $\Omega\,\mathrm{m}$ & Electrical resistivity. $\rho_n=1/\sigma_n$ in layer $n$. \\
+$\epsilon$ & $\mathrm{F\,m^{-1}}$ & Electric permittivity. Displacement current is neglected where $\omega\epsilon/\sigma\ll1$. \\
+$\mu,\ \mu_0$ & $\mathrm{H\,m^{-1}}$ & Magnetic permeability and free-space permeability. The ground is taken to have $\mu=\mu_0$. \\
+\multicolumn{3}{@{}l}{\textbf{Coordinates, periods and layer amplitudes}}\\*
+$x,y,z$ & $\mathrm{m}$ & Cartesian coordinates. $x$ and $y$ are horizontal. $z=0$ at the surface and increases downward. \\
+$\zeta,\ h_n$ & $\mathrm{m}$ & Depth within layer and finite layer thickness. $\zeta=0$ at the top of layer $n$ and $\zeta=h_n$ at its base. \\
+$n,\ N$ & $1$ & Layer index and total number of layers. Layer $1$ is uppermost. Layer $N$ is the terminating half space. \\
+$t,\ T$ & $\mathrm{s}$ & Time and oscillation period. $\omega=2\pi/T$. \\
+$\omega$ & $\mathrm{rad\,s^{-1}}$ & Angular frequency. $\omega=2\pi/T$. \\
+$k,\ k_n$ & $\mathrm{m^{-1}}$ & Complex propagation constant. $k^2=\mathrm{i}\omega\mu\sigma$, with $\operatorname{Re}k>0$. The downward component varies as $\exp(-kz)$. \\
+$\delta$ & $\mathrm{m}$ & Skin depth. $\delta=\sqrt{2/(\omega\mu\sigma)}$. A downward component decreases in amplitude by $\mathrm{e}^{-1}$ over this depth. \\
+$E_n^{\downarrow},\ E_n^{\uparrow}$ & $\mathrm{V\,m^{-1}}$ & Downward and upward electric amplitudes at the layer top. $E_n^{\downarrow}\exp(-k_n\zeta)$ and $E_n^{\uparrow}\exp(+k_n\zeta)$ are the two electric components at depth $\zeta$ within layer $n$. \\
+$E_{n,b}^{\downarrow},\ E_{n,b}^{\uparrow}$ & $\mathrm{V\,m^{-1}}$ & Downward and upward electric amplitudes at the layer base. $E_{n,b}^{\downarrow}=E_n^{\downarrow}\exp(-k_nh_n)$ and $E_{n,b}^{\uparrow}=E_n^{\uparrow}\exp(+k_nh_n)$. \\
+$E_b,\ H_b$ & $\mathrm{V\,m^{-1}},\ \mathrm{A\,m^{-1}}$ & Total tangential fields at an interface. Continuous across the interface under the stated boundary conditions. \\
+$E_0,\ B_0$ & $\mathrm{V\,m^{-1}},\ \mathrm{T}$ & Real surface electric or magnetic sinusoidal amplitude. $E_x(0,t)=E_0\cos(\omega t)$ in the depth example. $B_y(t)=B_0\cos(\omega t)$ in the example of the surface response. \\
+$\alpha$ & $1$ & Complex source multiplier. Dimensionless scaling of a reference forcing at fixed spatial geometry. \\
+$\mathcal{E}_x,\ \mathcal{H}_y$ & $\mathrm{V\,m^{-1}},\ \mathrm{A\,m^{-1}}$ & Fields for unit source multiplier. $E_x=\alpha\mathcal{E}_x$, $H_y=\alpha\mathcal{H}_y$. \\
+\multicolumn{3}{@{}l}{\textbf{Impedance, frequency response and delay}}\\*
+$Z,\ Z_n$ & $\Omega$ & Scalar MT impedance and impedance at the top of a layer. $Z=E_x/H_y$. The surface impedance is $Z_1$. \\
+$\eta,\ \eta_n$ & $\Omega$ & Intrinsic impedance of a uniform medium. $\eta=\sqrt{\mathrm{i}\omega\mu\rho}$. It is also the characteristic impedance of the equivalent line. \\
+$\mathbf{Z},\ Z_{ij}$ & $\Omega$ & MT impedance tensor and its entries. $E_x=Z_{xx}H_x+Z_{xy}H_y$ and $E_y=Z_{yx}H_x+Z_{yy}H_y$. \\
+$i,j$ & $1$ & Horizontal tensor component indices. $i,j\in\{x,y\}$. The imaginary unit is upright $\mathrm{i}$. \\
+$Z/\mu_0,\ Z_{ij}/\mu_0$ & $(\mathrm{V/m})/\mathrm{T}$ & Electric response per unit magnetic flux density. Plotted units: (mV/km)/nT. \\
+$R_n$ & $1$ & Electric amplitude reflection coefficient at a layer base. $R_n=E_{n,b}^{\uparrow}/E_{n,b}^{\downarrow}$. \\
+$\rho_a$ & $\Omega\,\mathrm{m}$ & Apparent resistivity. $\rho_a=|Z|^2/(\omega\mu_0)$. \\
+$\phi$ & $\mathrm{rad}$ & Surface impedance phase. $\phi=\arg Z$. For $\phi>0$, $E_x$ leads $H_y$. Plotted unit: degrees. \\
+$C$ & $\mathrm{m}$ & MT induction response of Schmucker and Weidelt. $C=Z/(\mathrm{i}\omega\mu_0)$. Plotted unit: km. \\
+$C_{\mathrm{GDS}}$ & $\mathrm{m}$ & Response of geomagnetic depth sounding. Defined from vertical magnetic field and horizontal divergence. Requires horizontal source variation. \\
+$Q$ & $1$ & Electric field at depth divided by its surface value. $Q=E_x(z)/E_x(0)$. In a half space, $Q=\exp[-(1+\mathrm{i})z/\delta]$. \\
+$\phi_Q$ & $\mathrm{rad}$ & Continuous phase of the depth response. $\phi_Q=-z/\delta$ in a half space. The phase is continuous, including complete rotations. \\
+$\tau_{\mathrm{ph}},\ \tau_{\mathrm{gr}}$ & $\mathrm{s}$ & Phase delay and group delay of the depth response. $\tau_{\mathrm{ph}}=-\phi_Q/\omega$, $\tau_{\mathrm{gr}}=-\partial\phi_Q/\partial\omega$ at fixed physical depth. \\
+\multicolumn{3}{@{}l}{\textbf{Circuit analogy, data diagnostics and operators}}\\*
+$V,\ I$ & $\mathrm{V},\ \mathrm{A}$ & Voltage and current on the equivalent transmission line. The differential equations correspond to those for $E_x,H_y$. Each field equation carries one more factor of inverse length. \\
+$Z',\ Y'$ & $\Omega\,\mathrm{m^{-1}},\ \mathrm{S\,m^{-1}}$ & Series impedance and shunt admittance per unit length. $Z'=\mathrm{i}\omega\mu$ and $Y'=\sigma$. With displacement current, $Y'=\sigma+\mathrm{i}\omega\epsilon$. \\
+$a$ & $1$ & Off diagonal magnitude asymmetry. Absolute difference between the two off diagonal magnitudes divided by their mean. Site values are medians over usable periods. \\
+$s$ & $\Omega$ & Impedance projection. $s=(Z_{xy}-Z_{yx})/2$, unchanged by rotation of the horizontal axes. It equals $Z$ for a layered Earth. \\
+$\mathbf{Z}_{\mathrm{a}}$ & $\Omega$ & Antisymmetric projection of the impedance tensor. $\mathbf{Z}_{\mathrm{a}}=(\mathbf{Z}-\mathbf{Z}^{\mathsf{T}})/2$, with diagonal entries zero and off diagonal entries $s$ and $-s$. \\
+$Z_{\mathrm{fit}}$ & $\Omega$ & Impedance of the layered profile fitted to $s$. Evaluated at the retained periods of a site to form the sampled fit. \\
+$\varepsilon_{\mathrm{vec}}$ & $1$ & Vector error of a predicted horizontal field. Root of the summed squared vector difference over the summed squared reference, Equation~\ref{eq:vector-error}. Plotted in per cent. \\
+$u_{ij}$ & $\Omega$ & Standard error of each part of an impedance entry. $u_{ij}=\sqrt{\operatorname{VAR}(Z_{ij})/2}$ after conversion to the $E/H$ convention. Used for the amplitude and approximate phase error bars. \\
+$\operatorname{VAR}(Z_{ij}),\ \operatorname{VAR}(s)$ & $\Omega^2$ & Reported variance of an impedance entry and variance assigned to the projection. Variance of the complex estimate, the mean squared modulus of its error. The real and imaginary parts each carry half. $\operatorname{VAR}(s)=[\operatorname{VAR}(Z_{xy})+\operatorname{VAR}(Z_{yx})]/4$. \\
+$\mathcal{F},\ \mathcal{F}^{-1}$ & $\text{operator}$ & Fourier transform and inverse transform. The inverse reconstructs time dependence with $\exp(+\mathrm{i}\omega t)$. \\
+$\mathrm{i}$ & $1$ & Imaginary unit. $\mathrm{i}^2=-1$. \\
+$\mathrm{e}$ & $1$ & Base of the natural exponential. $\mathrm{e}=2.71828\ldots$. \\
+\multicolumn{3}{@{}l}{\textbf{Conductivity inference and spatial prediction}}\\*
+$\mathbf{r}_p,\ \mathbf{r}_*$ & $\mathrm{m}$ & Site positions. $p$ denotes a retained site and $*$ an unobserved target, both on the same sphere. \\
+$p,q,\ M$ & $1$ & Retained site indices and count. $p,q=1,\ldots,M$. Layers use $n=1,\ldots,N$. \\
+$\sigma_{\mathrm{ref}}$ & $\mathrm{S\,m^{-1}}$ & Conductivity reference. $\sigma_{\mathrm{ref}}=1\,\mathrm{S\,m^{-1}}$ makes the logarithm dimensionless. \\
+$m_{pn},\ \mathbf{m}_p$ & $1$ & Log conductivity and profile vector. $m_{pn}=\log_{10}[\sigma_n(\mathbf{r}_p)/\sigma_{\mathrm{ref}}]$. Hats denote estimates. The subscript $\mathrm{ret}$ denotes stacked retained profiles. \\
+$\mathbf{e}_p,\ \mathcal{N}$ & $1$ & Error of a local fit as an observation of the latent profile, and the Gaussian distribution. $\mathbf{e}_p\sim\mathcal{N}(\mathbf{0},\boldsymbol{\Sigma}_{\mathrm{inv},p})$ in Equation~\ref{eq:local-observation}. \\
+$\mathbf{W}_p$ & $1$ & Kriging weight matrix. An $N\times N$ matrix for site $p$, with $\sum_{p=1}^{M}\mathbf{W}_p=\mathsf{I}_N$. \\
+$\mathsf{I}_N,\ \mathsf{U}$ & $1$ & Identity and mean design matrices. $\mathsf{I}_N$ is the $N\times N$ identity. $\mathsf{U}$ stacks $M$ copies vertically. Superscript $\mathsf{T}$ denotes transpose. \\
+$\boldsymbol{\beta}$ & $1$ & Spatial mean of log conductivity. One unknown constant per layer within each target neighbourhood. A hat denotes its estimate. \\
+$d_{pq},\ d_{*p},\ \ell$ & $\mathrm{m}$ & Site separations and correlation length. Chord distances between sites, or between target and site. Distances and $\ell$ use the same unit. \\
+$\psi_\ell(d)$ & $1$ & Spatial correlation. Mat\'ern correlation with smoothness $3/2$. \\
+$\nu_{\mathrm{nug}}$ & $1$ & Relative process nugget. $\nu_{\mathrm{nug}}=0.1$ multiplies $\boldsymbol{\Sigma}_{\mathrm{depth}}$ to represent unresolved spatial variability. \\
+$\boldsymbol{\Sigma}_{\mathrm{inv},p},\ \boldsymbol{\Sigma}_{\mathrm{depth}}$ & $1$ & Inversion and depth covariances. $N\times N$ matrices for the local inversion at site $p$ and the spatial process across layers. \\
+$\boldsymbol{\Sigma}_{\mathrm{ret}},\ \boldsymbol{\Sigma}_{*\mathrm{ret}}$ & $1$ & Retained and target cross covariances. The $MN\times MN$ retained covariance includes inversion uncertainty. The target cross covariance is $N\times MN$. \\
+$\boldsymbol{\Sigma}_{\mathrm{prior}},\ \boldsymbol{\Sigma}_{\mathrm{pred}},\ \boldsymbol{\Sigma}_{\beta}$ & $1$ & Prior, prediction and mean covariances. $N\times N$ matrices. Prediction uncertainty includes mean estimation and the process nugget, but no target measurement noise. \\
+$\mathsf{A}_*$ & $1$ & Mean correction matrix. $\mathsf{A}_*=\mathsf{I}_N-\boldsymbol{\Sigma}_{*\mathrm{ret}}\boldsymbol{\Sigma}_{\mathrm{ret}}^{-1}\mathsf{U}$. \\
+\end{longtable}
+\endgroup
